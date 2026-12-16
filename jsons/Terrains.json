@@ -1,0 +1,27 @@
+[
+  {
+    "name": "火焰",
+    "type": "TerrainFeature",
+    "food": -1,
+    "production": 1,
+    "occursOn": [
+      "Grassland",
+      "Plains",
+      "Desert",
+      "Tundra",
+      "Snow",
+      "Hill",
+      "Mountain"
+    ],
+    "movementCost": 2,
+    "defenceBonus": -0.15,
+    "overrideStats": false,
+    "RGB": [220, 80, 20],
+    "uniques": [
+      "Rough terrain",
+      "Units ending their turn on this terrain take [15] damage",
+      "Nullifies all other stats this tile provides",
+      "Doesn't generate naturally"
+    ]
+  }
+]

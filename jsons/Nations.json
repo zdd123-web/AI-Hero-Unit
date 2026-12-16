@@ -1,0 +1,22 @@
+//Barbarian
+[
+	{
+	"name": "Barbarians",
+	"outerColor": [0,0,0],
+                "innerColor": [185,12,12],
+		"uniques": ["Can only heal by pillaging", "Excluded from map editor",
+		"[Land] units gain the [Undead] promotion",
+		"[Water] units gain the [Undead] promotion",
+		"[Land] units gain the [Breach the Walls] promotion",
+		"[Water] units gain the [Breach the Walls] promotion",
+		"[Land] units gain the [Eat the Living] promotion",
+		"[Water] units gain the [Eat the Living] promotion",
+		"[Land] units gain the [Hard to Kill Twice] promotion",
+		"[Water] units gain the [Hard to Kill Twice] promotion",
+		"[Land] units gain the [Sickening Plague] promotion",
+		"[Water] units gain the [Sickening Plague] promotion",
+		"[Land] units gain the [Summon the Lich King] promotion",
+		"[Water] units gain the [Summon the Lich King] promotion"
+                ]
+	}
+]

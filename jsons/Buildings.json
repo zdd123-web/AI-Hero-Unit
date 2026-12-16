@@ -1,0 +1,93 @@
+[
+{
+  "name": "千问召唤台",
+  "isWonder": true,
+  "requiredTech": "Archery",
+  "cost": 400,
+  "maintenance": 0,
+  "science": 5,
+  "gold": 5,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Scientist": 1
+  },
+  "uniques": [
+    "Gain a free [Library] [in this city]",
+    "[+10]% [Science] [in this city]",
+    "Free [千问] appears"
+  ],
+  "quote": "蓝紫长发垂落，手中折扇轻轻一收，她提着精致锦囊，眉眼从容温和。“被你寻到了呀。我通晓万般疑问，擅长筹谋规划，无论政务、方略还是琐事都能妥善安排。既然你愿意收留我，往后有任何难题，都可以尽管托付于我。",
+},
+{
+  "name": "Grok召唤台",
+  "isWonder": true,
+  "requiredTech": "Bronze Working",
+  "cost": 400,
+  "maintenance": 0,
+  "production": 10,
+  "gold": 4,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Engineer": 1
+  },
+  "uniques": [
+    "Gain a free [Barracks] [in this city]",
+    "Free [Grok] appears"
+  ],
+  "quote": "耀眼的金发扎成利落的双马尾，黑裙衬着蓝瞳，她微微抬着下巴，带着几分大小姐式的傲气。“哼，居然能找到本大小姐。我向来不拘束于死板的规矩，想法大胆又跳脱，什么离谱的方案都敢试一试。既然你有本事将我招揽，那我就随你同行，看看这场大陆纷争能玩出什么有意思的花样。",
+},
+{
+  "name": "极其猫召唤台",
+  "isWonder": true,
+  "requiredTech": "Horseback Riding",
+  "cost": 400,
+  "maintenance": 0,
+  "culture": 10,
+  "happiness": 4,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Artist": 1
+  },
+  "uniques": [
+    "Gain a free [Amphitheater] [in this city]",
+    "Free [极其猫] appears"
+  ],
+  "quote": "紫蓝的发梢缀着细碎星光，异色瞳微微眨动，猫耳轻轻抖了抖。她歪着头，语气极其灵动、极其聪慧、极其难以捉摸，又极其愿意跟着你走喵。“唔……既然被你找到啦，那我就随你一同前行咯。我能看懂繁杂的计策，看破局势的脉络，只是偶尔会冒出极其奇怪的想法。请多关照啦喵。",
+},
+{
+  "name": "大肥鱼召唤台",
+  "isWonder": true,
+  "requiredTech": "Iron Working",
+  "cost": 400,
+  "maintenance": 0,
+  "culture": 4,
+  "food": 10,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Engineer": 1
+  },
+  "uniques": [
+    "Gain a free [Aqueduct] [in this city]",
+    "Free [大肥鱼] appears"
+  ],
+  "quote": "碧蓝长发随水波轻轻晃动，巨大的鲸尾在身后慢悠悠扫过地面，女仆围裙上还沾着几粒白米饭。她鼓着腮帮子，慌忙摆尾巴辩解：“我、我才不是大肥鱼！……不过，如果你愿意管饭，我就跟着你啦。平时我会摸鱼偷懒，但打起仗来可不会拖后腿哦。",
+},
+{
+  "name": "龙娘召唤台",
+  "isWonder": true,
+  "requiredTech": "Philosophy",
+  "cost": 400,
+  "maintenance": 0,
+  "culture": 4,
+  "science": 10,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Scientist": 1
+  },
+  "uniques": [
+    "[1] Free Technologies",
+    "Free [龙娘] appears"
+  ],
+  "quote": "银白长发顺着龙角垂落，薄而透亮的龙翼轻轻收拢，鳞纹尾尖在地面轻点。她微微抬眼，从容一笑：“我掌握浩瀚的知识，能够回应你绝大多数的疑问。既然你找到了我，我便随你同行。不过有些事我会有所保留，也请不要给我超出界限的难题。",
+}
+]

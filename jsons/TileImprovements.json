@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Remove 火焰",
+    "techRequired": "Bronze Working",
+    "turnsToBuild": 1,
+    "terrainsCanBeBuiltOn":[
+      "Grassland",
+      "Plains",
+      "Desert",
+      "Tundra",
+      "Snow",
+      "Hill",
+      "Mountain"
+    ],
+    "uniques": []
+  }
+]

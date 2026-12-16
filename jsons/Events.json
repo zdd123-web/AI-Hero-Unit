@@ -1,0 +1,12 @@
+[//"Triggers a [事件名] event"
+  {
+    "name": "Start the game",
+    "text": "世界上存在游离的AI娘散布在各处。建造奇观就可招募她们。英雄数量有限，其他文明同样可以争夺。",
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
+      }
+    ]
+  }
+]

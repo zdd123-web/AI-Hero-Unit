@@ -1,0 +1,14 @@
+[
+    {
+        "name": "HeroUnit",
+        "movementType": "Land",
+        "uniques": [
+            "Comment [所有英雄单位自带基础效果]",
+            "Can move after attacking",
+            "Never appears as a Barbarian unit"
+        ],
+        "civilopediaText": [
+        {"text": "英雄单位，强大的特殊作战单位。"}
+        ]
+    }
+]

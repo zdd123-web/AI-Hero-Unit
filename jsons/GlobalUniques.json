@@ -1,0 +1,8 @@
+//开始游戏
+{
+    "name": "Global uniques",
+    "uniques": [
+    "Triggers a [Start the game] event <when number of [turns] is equal to [1]> <for [Human player] Civilizations><upon turn start>"
+//<在回合为[1]时给玩家触发事件><当回合开始时>
+     ]
+}

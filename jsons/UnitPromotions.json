@@ -1,0 +1,184 @@
+[
+  {
+    "name": "神射手",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["HeroUnit"],
+    "row": 14,
+    "column": 3,
+    "uniques": [
+      "Ranged attacks may be performed over obstacles"
+    ]
+  },
+  {
+    "name": "天网",
+    "prerequisites": ["突袭 II", "防守 II"],
+    "unitTypes": ["HeroUnit"],
+    "row": 13,
+    "column": 3,
+    "uniques": [
+      "Can see over obstacles",
+      "[+1] Sight"
+    ]
+  },
+{
+    "name": "火遁",
+    "prerequisites": ["突袭 I", "防守 I"],
+    "unitTypes": ["HeroUnit"],
+    "row": 12,
+    "column": 3,
+    "uniques": [
+  "Turn this tile into a [火焰] tile <for every adjacent [All]> <upon defeating a [All] unit>"
+    ]
+  },
+  {
+    "name": "火烧连营",
+    "prerequisites": ["突袭 I", "防守 I"],
+    "unitTypes": ["HeroUnit"],
+    "row": 12,
+    "column": 2,
+    "uniques": [
+      "[Target Unit] gains the [引火烧身] status for [2] turn(s) <upon damaging a [Military] unit>"
+    ]
+  },
+  {
+    "name": "闪击战术",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["HeroUnit"],
+    "row": 14,
+    "column": 1,
+    "uniques": [
+      "[1] additional attacks per turn"
+    ]
+  },
+  {
+    "name": "战术回复",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["HeroUnit"],
+    "row": 14,
+    "column": 2,
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  },
+  {
+    "name": "猛烈追击",
+    "prerequisites": ["突袭 II", "防守 II"],
+    "unitTypes": ["HeroUnit"],
+    "row": 13,
+    "column": 2,
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ]
+  },
+  {
+    "name": "欲火重生",
+    "unitTypes": ["HeroUnit"],
+    "row": 10,
+    "column": 0,
+    "uniques": [
+      "[This Unit] heals [50] HP",
+      "Doing so will consume this opportunity to choose a Promotion"
+    ]
+  },
+  {
+    "name": "急行军",
+    "unitTypes": ["HeroUnit"],
+    "row": 10,
+    "column": 1,
+    "uniques": [
+      "[+1] Movement",
+      "Ignores terrain cost"
+    ]
+  },
+  {
+    "name": "突袭 I",
+    "unitTypes": ["HeroUnit"],
+    "row": 11,
+    "column": 1,
+    "uniques": [
+      "[+10]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "突袭 II",
+    "prerequisites":["突袭 I"],
+    "unitTypes": ["HeroUnit"],
+    "row": 12,
+    "column": 1,
+    "uniques": [
+      "[+10]% Strength <when attacking>",
+      "[This Unit] heals [10] HP <upon ending a turn in a [Open terrain] tile>"
+    ]
+  },
+  {
+    "name": "突袭 III",
+    "prerequisites":["突袭 II"],
+    "unitTypes": ["HeroUnit"],
+    "row": 13,
+    "column": 1,
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "防守 I",
+    "unitTypes": ["HeroUnit"],
+    "row": 11,
+    "column": 4,
+    "uniques": [
+      "[+10]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "防守 II",
+    "prerequisites":["防守 I"],
+    "unitTypes": ["HeroUnit"],
+    "row": 12,
+    "column": 4,
+    "uniques": [
+      "[+10]% Strength <when defending>",
+      "[This Unit] heals [10] HP <upon ending a turn in a [Rough terrain] tile>"
+    ]
+  },
+  {
+    "name": "防守 III",
+    "prerequisites":["防守 II"],
+    "unitTypes": ["HeroUnit"],
+    "row": 13,
+    "column": 4,
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ]
+  },
+	{
+		"name": "Undead",
+		"uniques": ["Uncapturable", "May capture killed [Military] units"]
+	},
+	{
+		"name": "Breach the Walls",
+		"uniques": ["[+15]% Strength <vs cities> <when attacking>","Double movement in [Fallout]", "[+10]% Strength <when fighting in [Fallout] tiles>"]
+	},
+	{
+		"name": "Eat the Living",
+		"uniques": ["Heals [30] damage if it kills a unit", "Earn [100]% of killed [Military] unit's [Strength] as [Culture]", "Earn [100]% of the damage done to [All] units as [Gold]"]
+	},
+	{
+		"name": "Hard to Kill Twice",
+		"uniques": ["[+15]% Strength <when defending>"]
+	},
+	{
+		"name": "Sickening Plague",
+		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles", "[+5]% Strength <vs [Wounded] units>"]
+	},
+	{
+		"name": "Summon the Lich King",
+		"uniques": ["[Great General] is earned [25]% faster"]
+	},
+                {
+	"name": "引火烧身",
+	"uniques": [
+		  "Turn this tile into a [火焰] tile <upon turn start>",
+  "Turn this tile into a [火焰] tile <for every adjacent [All]> <upon damaging a [All] unit>"
+	],
+      }
+]
