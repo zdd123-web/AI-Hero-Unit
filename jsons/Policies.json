@@ -1,0 +1,71 @@
+[
+      {
+        "name": "AI革命",
+        "era": "Ancient era",
+        "priorities": {
+        "Neutral": 10,
+        "Cultural": 15,
+        "Religious": 20
+        },
+        "uniques": [
+             "Earn [100]% of the damage done to [All] units as [Science] <for [all] units>"
+        ],
+        "policies": [
+            {
+                "name": "AI工业",
+                "row": 1,
+                "column": 2,                
+                "requires": [AI革命],
+                "uniques": [
+                    "[+1 Production] from [Bonus resource] tiles [in all cities]"
+                ]
+            },
+            {
+                "name": "AI奇迹",
+                "row": 1,
+                "column": 5,
+                "requires": [AI革命],
+                "uniques": [
+                    "[+30]% [Science] [in all cities with a world wonder]"
+                ]
+            },
+            {
+                "name": "AI芯片",
+                "row": 2,
+                "column": 1,
+                "requires": ["AI工业"],
+                "uniques": [
+                    "[+10]% [Science] [in all cities]",
+                    "[1] Free Technologies"
+                ]
+            },
+            {
+                "name": "智能家具",
+                "row": 2,
+                "column": 3,
+                "requires": ["AI工业"],
+                "uniques": [
+                    "[+1 Happiness] from every [Library]",
+                    "[+1 Happiness] from every [University]",
+                    "[+1 Happiness] from every [Public School]"
+                ]
+            },
+            {
+                "name": "AI自主研发",
+                "row": 3,
+                "column": 4,
+                "requires": ["智能家具", "AI奇迹"],
+                "uniques": ["[-10]% Culture cost of adopting new Policies",
+                "[-10]% Science cost of researching new Technologies"
+                ]
+            },
+            {
+                "name": "AI革命 Complete",
+                "uniques": [
+                    "[Gold] cost of purchasing items in cities [-20]%",
+                    "[+5 Science, +2 Culture, +2 Food] from every [Academy]"
+                ]
+            }
+        ]
+    }
+]

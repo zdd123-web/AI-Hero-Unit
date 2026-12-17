@@ -1,6 +1,6 @@
 [
   {
-    "name": "神射手",
+    "name": "精准打击",
     "prerequisites": ["突袭 III", "防守 III"],
     "unitTypes": ["HeroUnit"],
     "row": 14,
@@ -31,7 +31,7 @@
     ]
   },
   {
-    "name": "火烧连营",
+    "name": "火攻",
     "prerequisites": ["突袭 I", "防守 I"],
     "unitTypes": ["HeroUnit"],
     "row": 12,
@@ -152,27 +152,17 @@
   },
 	{
 		"name": "Undead",
-		"uniques": ["Uncapturable", "May capture killed [Military] units"]
-	},
-	{
-		"name": "Breach the Walls",
-		"uniques": ["[+15]% Strength <vs cities> <when attacking>","Double movement in [Fallout]", "[+10]% Strength <when fighting in [Fallout] tiles>"]
-	},
-	{
-		"name": "Eat the Living",
-		"uniques": ["Heals [30] damage if it kills a unit", "Earn [100]% of killed [Military] unit's [Strength] as [Culture]", "Earn [100]% of the damage done to [All] units as [Gold]"]
-	},
-	{
-		"name": "Hard to Kill Twice",
-		"uniques": ["[+15]% Strength <when defending>"]
-	},
-	{
-		"name": "Sickening Plague",
-		"uniques": ["[-10]% Strength for enemy [Military] units in adjacent [All] tiles", "[+5]% Strength <vs [Wounded] units>"]
-	},
-	{
-		"name": "Summon the Lich King",
-		"uniques": ["[Great General] is earned [25]% faster"]
+		"uniques": [
+                                    "May capture killed [Military] units",
+                                    "[+15]% Strength <vs cities> <when attacking>",
+                                    "Double movement in [Fallout]",
+                                    "[+10]% Strength <when fighting in [Fallout] tiles>",
+                                    "Heals [30] damage if it kills a unit",
+                                    "Earn [100]% of the damage done to [All] units as [Gold]",
+		    "[+15]% Strength <when defending>",
+		    "[-10]% Strength for enemy [Military] units in adjacent [All] tiles",
+		    "[+10]% Strength <vs [Wounded] units>"
+                                  ]
 	},
                 {
 	"name": "引火烧身",
