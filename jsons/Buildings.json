@@ -1,5 +1,16 @@
 [
 {
+    "name": "豆包召唤阵",
+    "isWonder": true,
+    "requiredTech": "中转站复兴",
+    "cost": 185,
+    "gold": 2,
+    "science": 1,
+    "culture": 1,
+    "happiness": 1,
+    "uniques": ["Free [豆包] appears"]
+},
+{
   "name": "千问召唤台",
   "isWonder": true,
   "requiredTech": "Archery",

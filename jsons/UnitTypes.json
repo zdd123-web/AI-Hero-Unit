@@ -5,10 +5,26 @@
         "uniques": [
             "Comment [所有英雄单位自带基础效果]",
             "Can move after attacking",
-            "Never appears as a Barbarian unit"
+            "Never appears as a Barbarian unit",
+            "Unbuildable",
+            "Cannot be purchased"
         ],
         "civilopediaText": [
         {"text": "英雄单位，强大的特殊作战单位。"}
+        ]
+    },
+    {
+        "name": "Civilian Hero",
+        "movementType": "Land",
+        "uniques": [
+            "Comment [所有平民英雄自带基础效果]",
+            "[+10]% Strength bonus for [HeroUnit] units within [0] tiles",
+            "Cannot be purchased",
+            "Unbuildable",
+            "Never appears as a Barbarian unit"
+        ],
+        "civilopediaText": [
+        {"text": "平民英雄，特殊平民单位。"}
         ]
     }
 ]

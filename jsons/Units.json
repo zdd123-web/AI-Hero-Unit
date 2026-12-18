@@ -1,5 +1,16 @@
 [
 {
+    "name": "豆包",
+    "unitType": "Civilian Hero",
+    "movement": 2,
+    "uniques": [
+        "Can build [豆包食堂] improvements on tiles",
+        "Limited to [1] per Civilization",
+        "Can build [All] improvements on tiles",
+        "Can build [All Road] improvements on tiles"
+    ]
+},
+{
     "name": "千问",
     "unitType": "HeroUnit",
     "cost": 150,
@@ -10,9 +21,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength <when defending>",
-        "[+1] Sight",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+1] Sight"
 ]
     "civilopediaText": [
         {"text": "英雄单位。属于独立英雄分类。"}
@@ -29,9 +38,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+30]% Strength <when defending>",
-        "[+2] Sight",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+2] Sight"
     ]
   },
   {
@@ -45,9 +52,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+40]% Strength <when defending>",
-        "[+3] Sight",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+3] Sight"
     ]
   },
   {
@@ -60,9 +65,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+50]% Strength <when defending>"
-        "[+3] Sight",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+3] Sight"
     ]
   },
 {
@@ -76,9 +79,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+10]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
-        "[+50]% Strength <vs [Mounted] units>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+50]% Strength <vs [Mounted] units>"
 ]
     "civilopediaText": [
         {"text": "英雄单位。属于独立英雄分类。"}
@@ -95,9 +96,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
-        "[+50]% Strength <vs [Mounted] units>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+50]% Strength <vs [Mounted] units>"
     ]
   },
   {
@@ -112,9 +111,7 @@
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
         "[+33]% Strength <vs [Mounted] units>",
-        "[+35]% Strength <when defending><when fighting in [Open terrain] tiles>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+35]% Strength <when defending><when fighting in [Open terrain] tiles>"
     ]
   },
   {
@@ -127,9 +124,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
-        "[+100]% Strength <vs [Armored] units>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+100]% Strength <vs [Armored] units>"
     ]
   },
 {
@@ -144,9 +139,7 @@
     "uniques": [
         "Transfer Movement to [Great General]",
         "[+10]% Strength <when stacked with a [Great General] unit>",
-        "[-20]% Strength <vs cities><when attacking>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[-20]% Strength <vs cities><when attacking>"
 ]
     "civilopediaText": [
         {"text": "英雄单位。属于独立英雄分类。"}
@@ -164,9 +157,7 @@
     "uniques": [
         "Transfer Movement to [Great General]",
         "[+15]% Strength <when stacked with a [Great General] unit>",
-        "[-15]% Strength <vs cities><when attacking>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[-15]% Strength <vs cities><when attacking>"
     ]
   },
   {
@@ -181,9 +172,7 @@
     "uniques": [
         "Transfer Movement to [Great General]",
         "[+20]% Strength <when stacked with a [Great General] unit>",
-        "[-10]% Strength <vs cities><when attacking>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[-10]% Strength <vs cities><when attacking>"
     ]
   },
   {
@@ -196,9 +185,7 @@
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Great General]",
-        "[+20]% Strength <when stacked with a [Great General] unit>",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+20]% Strength <when stacked with a [Great General] unit>"
     ]
   },
 {
@@ -211,9 +198,7 @@
     "upgradesTo": "大肥鱼二级",
     "canBePromoted": true,
     "uniques": [
-        "All adjacent units heal [10] HP when healing",
-        "Unbuildable",
-        "Cannot be purchased"
+        "All adjacent units heal [10] HP when healing"
 ]
     "civilopediaText": [
         {"text": "英雄单位。属于独立英雄分类。"}
@@ -229,9 +214,7 @@
     "upgradesTo": "大肥鱼三级",
     "canBePromoted": true,
     "uniques": [
-      "All adjacent units heal [20] HP when healing",
-      "Unbuildable",
-      "Cannot be purchased"
+      "All adjacent units heal [20] HP when healing"
     ]
   },
   {
@@ -244,9 +227,7 @@
     "upgradesTo": "大肥鱼四级",
     "canBePromoted": true,
     "uniques": [
-      "All adjacent units heal [30] HP when healing",
-      "Unbuildable",
-      "Cannot be purchased"
+      "All adjacent units heal [30] HP when healing"
     ]
   },
   {
@@ -258,9 +239,7 @@
     "requiredTech": "Plastics",
     "canBePromoted": true,
     "uniques": [
-      "All adjacent units heal [30] HP when healing",
-      "Unbuildable",
-      "Cannot be purchased"
+      "All adjacent units heal [30] HP when healing"
     ]
   },
   {
@@ -276,9 +255,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+10]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
-        "[+25]% XP gained from combat",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+25]% XP gained from combat"
 ]
     "civilopediaText": [
         {"text": "英雄单位。属于独立英雄分类。"}
@@ -297,9 +274,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
-        "[+25]% XP gained from combat",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+25]% XP gained from combat"
     ]
   },
   {
@@ -315,9 +290,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
-        "[+25]% XP gained from combat",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+25]% XP gained from combat"
     ]
   },
   {
@@ -332,9 +305,7 @@
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
-        "[+25]% XP gained from combat",
-        "Unbuildable",
-        "Cannot be purchased"
+        "[+25]% XP gained from combat"
     ]
   }
 ]

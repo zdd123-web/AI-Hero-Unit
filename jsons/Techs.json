@@ -1,0 +1,20 @@
+[
+    {
+        "columnNumber": 2,
+        "era": "Ancient era",
+        "techCost": 55,
+        "buildingCost": 75,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "中转站复兴",
+                "row": 11,
+                "cost": 120,
+                "prerequisites": ["Mining"],
+                "uniqueTo": "玄蟾",
+                "quote": "我们应该庆幸多数AI的指令是造福人类。",
+                "uniques": []
+            }
+        ]
+    }
+]

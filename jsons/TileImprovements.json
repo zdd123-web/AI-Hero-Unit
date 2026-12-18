@@ -1,5 +1,19 @@
 [
   {
+    "name": "豆包食堂",
+    "techRequired": "中转站复兴",
+    "terrainsCanBeBuiltOn": ["Land"],
+    "turnsToBuild": 12,
+    "uniques": [
+        "Only available <when [豆包]>",
+        "[+1 Food] for each adjacent [Grassland]",
+        "[+1 Food] for each adjacent [Plains]",
+        "Removes removable features when built",
+        "Will not be replaced by automated units",
+        "Pillaging this improvement yields approximately [+20 Gold]"
+    ]
+  },
+  {
     "name": "Remove 火焰",
     "techRequired": "Bronze Working",
     "turnsToBuild": 1,
