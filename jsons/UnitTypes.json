@@ -18,7 +18,7 @@
         "movementType": "Land",
         "uniques": [
             "Comment [所有平民英雄自带基础效果]",
-            "[+10]% Strength bonus for [HeroUnit] units within [0] tiles",
+            "[+15]% Strength bonus for [HeroUnit] units within [0] tiles",
             "Cannot be purchased",
             "Unbuildable",
             "Never appears as a Barbarian unit"

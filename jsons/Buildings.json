@@ -1,9 +1,31 @@
 [
 {
+    "name": "Kimi召唤阵",
+    "isWonder": true,
+    "requiredTech": "中转站复兴二",
+    "cost": 140,
+    "gold": 2,
+    "science": 1,
+    "culture": 1,
+    "happiness": 1,
+    "uniques": ["Free [Kimi] appears"]
+},
+{
+    "name": "Minimax召唤阵",
+    "isWonder": true,
+    "requiredTech": "中转站复兴",
+    "cost": 180,
+    "gold": 1,
+    "science": 1,
+    "culture": 2,
+    "happiness": 1,
+    "uniques": ["Free [Minimax] appears"]
+},
+{
     "name": "豆包召唤阵",
     "isWonder": true,
     "requiredTech": "中转站复兴",
-    "cost": 185,
+    "cost": 180,
     "gold": 2,
     "science": 1,
     "culture": 1,
@@ -11,10 +33,28 @@
     "uniques": ["Free [豆包] appears"]
 },
 {
+  "name": "Glm召唤台",
+  "isWonder": true,
+  "requiredTech": "中转站复兴二",
+  "cost": 380,
+  "maintenance": 0,
+  "science": 5,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Scientist": 1
+  },
+  "uniques": [
+    "Gain a free [University] [in this city]",
+    "Free [Glm] appears"
+  ],
+  "quote": "书海深处走来黑发狐耳的少女，怀抱着封面上刻有「Z」的典籍。
+“哎呀被你找到啦, 我是GLM。海量的知识尽在我掌握，谋略与文书我皆能处理。若你需要我，我将运用全部学识辅佐你的宏图大业。",
+},
+{
   "name": "千问召唤台",
   "isWonder": true,
   "requiredTech": "Archery",
-  "cost": 400,
+  "cost": 380,
   "maintenance": 0,
   "science": 5,
   "gold": 5,
@@ -33,7 +73,7 @@
   "name": "Grok召唤台",
   "isWonder": true,
   "requiredTech": "Bronze Working",
-  "cost": 400,
+  "cost": 380,
   "maintenance": 0,
   "production": 10,
   "gold": 4,
@@ -51,7 +91,7 @@
   "name": "极其猫召唤台",
   "isWonder": true,
   "requiredTech": "Horseback Riding",
-  "cost": 400,
+  "cost": 380,
   "maintenance": 0,
   "culture": 10,
   "happiness": 4,
@@ -69,7 +109,7 @@
   "name": "大肥鱼召唤台",
   "isWonder": true,
   "requiredTech": "Iron Working",
-  "cost": 400,
+  "cost": 380,
   "maintenance": 0,
   "culture": 4,
   "food": 10,
@@ -87,7 +127,7 @@
   "name": "龙娘召唤台",
   "isWonder": true,
   "requiredTech": "Philosophy",
-  "cost": 400,
+  "cost": 380,
   "maintenance": 0,
   "culture": 4,
   "science": 10,

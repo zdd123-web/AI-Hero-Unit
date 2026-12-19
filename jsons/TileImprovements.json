@@ -1,9 +1,24 @@
 [
   {
+    "name": "拍摄场地",
+    "techRequired": "中转站复兴",
+    "terrainsCanBeBuiltOn": ["Land"],
+    "turnsToBuild": 14,
+    "uniques": [
+        "Only available <when [Minimax]>",
+        "[+1 Culture] for each adjacent [Tundra]",
+        "[+1 Culture] for each adjacent [Snow]",
+        "Removes removable features when built",
+        "Will not be replaced by automated units",
+        "Pillaging this improvement yields approximately [+20 Culture]",
+        "[+1 Food]"
+    ]
+  },
+  {
     "name": "豆包食堂",
     "techRequired": "中转站复兴",
     "terrainsCanBeBuiltOn": ["Land"],
-    "turnsToBuild": 12,
+    "turnsToBuild": 14,
     "uniques": [
         "Only available <when [豆包]>",
         "[+1 Food] for each adjacent [Grassland]",
