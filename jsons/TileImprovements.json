@@ -1,4 +1,106 @@
 [
+	{
+		"name": "克劳德雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
+		"name": "极其猫雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
+		"name": "Grok雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
+		"name": "大肥鱼雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
+		"name": "龙娘雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
+		"name": "千问雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
   {
     "name": "拍摄场地",
     "techRequired": "中转站复兴",

@@ -1,4 +1,62 @@
 [
+  {
+    "name": "克劳德",
+    "unitType": "HeroUnit",
+    "cost": 150,
+    "movement": 3,
+    "strength": 14,
+    "requiredTech": "Theology",
+    "canBePromoted": true,
+    "Upgrades to": "克劳德Ⅱ",
+    "uniques": [
+        "[+1]% Strength <for every [90] [Faith]>",
+        "May Paradrop to [Land] tiles up to [4] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
+    ]
+    "civilopediaText": [
+        {"text": "英雄单位。属于独立英雄分类。"}
+    ]
+  },
+  {
+    "name": "克劳德Ⅱ",
+    "unitType": "HeroUnit",
+    "cost": 150,
+    "movement": 3,
+    "strength": 24,
+    "requiredTech": "Acoustics",
+    "canBePromoted": true,
+    "Upgrades to": "克劳德Ⅲ",
+    "uniques": [
+        "[+1]% Strength <for every [85] [Faith]>",
+        "May Paradrop to [Land] tiles up to [5] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
+    ]
+  },
+  {
+    "name": "克劳德Ⅲ",
+    "unitType": "HeroUnit",
+    "cost": 150,
+    "movement": 4,
+    "strength": 36,
+    "requiredTech": "Electricity",
+    "canBePromoted": true,
+    "Upgrades to": "克劳德Ⅳ",
+    "uniques": [
+        "[+1]% Strength <for every [80] [Faith]>",
+        "May Paradrop to [Land] tiles up to [6] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
+    ]
+  },
+  {
+    "name": "克劳德Ⅳ",
+    "unitType": "HeroUnit",
+    "cost": 150,
+    "movement": 4,
+    "strength": 60,
+    "requiredTech": "Radar",
+    "canBePromoted": true,
+    "uniques": [
+        "[+1]% Strength <for every [75] [Faith]>",
+        "May Paradrop to [Land] tiles up to [7] tiles away <in [{Friendly} {Land}] tiles> <if it hasn't used other actions yet>",
+    ]
+  },
 {
     "name": "Glm",
     "unitType": "HeroUnit",
@@ -8,7 +66,7 @@
     "rangedStrength": 15,
     "range": 2,
     "requiredTech": "中转站复兴二",
-    "upgradesTo": "Glm二级",
+    "upgradesTo": "GlmⅡ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
@@ -20,7 +78,7 @@
     ]
   },
   {
-    "name": "Glm二级",
+    "name": "GlmⅡ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 3,
@@ -28,7 +86,7 @@
     "rangedStrength": 22,
     "range": 3,
     "requiredTech": "Printing Press",
-    "upgradesTo": "Glm三级",
+    "upgradesTo": "GlmⅢ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
@@ -37,7 +95,7 @@
     ]
   },
   {
-    "name": "Glm三级",
+    "name": "GlmⅢ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 4,
@@ -45,7 +103,7 @@
     "rangedStrength": 34,
     "range": 3,
     "requiredTech": "Rifling",
-    "upgradesTo": "Glm四级",
+    "upgradesTo": "GlmⅣ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
@@ -54,7 +112,7 @@
     ]
   },
   {
-    "name": "Glm四级",
+    "name": "GlmⅣ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 4,
@@ -112,7 +170,7 @@
     "movement": 3,
     "strength": 10,
     "requiredTech": "Archery",
-    "upgradesTo": "千问二级",
+    "upgradesTo": "千问Ⅱ",
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength <when defending>",
@@ -123,13 +181,13 @@
     ]
   },
   {
-    "name": "千问二级",
+    "name": "千问Ⅱ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 3,
     "strength": 18,
     "requiredTech": "Guilds",
-    "upgradesTo": "千问三级",
+    "upgradesTo": "千问Ⅲ",
     "canBePromoted": true,
     "uniques": [
         "[+30]% Strength <when defending>",
@@ -137,13 +195,13 @@
     ]
   },
   {
-    "name": "千问三级",
+    "name": "千问Ⅲ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 4,
     "strength": 30,
     "requiredTech": "Economics",
-    "upgradesTo": "千问四级",
+    "upgradesTo": "千问Ⅳ",
     "canBePromoted": true,
     "uniques": [
         "[+40]% Strength <when defending>",
@@ -151,7 +209,7 @@
     ]
   },
   {
-    "name": "千问四级",
+    "name": "千问Ⅳ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 4,
@@ -170,7 +228,7 @@
     "movement": 3,
     "strength": 15,
     "requiredTech": "Bronze Working",
-    "upgradesTo": "Grok二级",
+    "upgradesTo": "GrokⅡ",
     "canBePromoted": true,
     "uniques": [
         "[+10]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
@@ -181,13 +239,13 @@
     ]
   },
   {
-    "name": "Grok二级",
+    "name": "GrokⅡ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 3,
     "strength": 20,
     "requiredTech": "Civil Service",
-    "upgradesTo": "Grok三级",
+    "upgradesTo": "GrokⅢ",
     "canBePromoted": true,
     "uniques": [
         "[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
@@ -195,13 +253,13 @@
     ]
   },
   {
-    "name": "Grok三级",
+    "name": "GrokⅢ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 4,
     "strength": 32,
     "requiredTech": "Metallurgy",
-    "upgradesTo": "Grok四级",
+    "upgradesTo": "GrokⅣ",
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when attacking>",
@@ -210,7 +268,7 @@
     ]
   },
   {
-    "name": "Grok四级",
+    "name": "GrokⅣ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 4,
@@ -229,7 +287,7 @@
     "movement": 5,
     "strength": 16,
     "requiredTech": "Horseback Riding",
-    "upgradesTo": "极其猫二级",
+    "upgradesTo": "极其猫Ⅱ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Great General]",
@@ -241,13 +299,13 @@
     ]
   },
   {
-    "name": "极其猫二级",
+    "name": "极其猫Ⅱ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 6,
     "strength": 24,
     "requiredTech": "Chivalry",
-    "upgradesTo": "极其猫三级",
+    "upgradesTo": "极其猫Ⅲ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Great General]",
@@ -256,13 +314,13 @@
     ]
   },
   {
-    "name": "极其猫三级",
+    "name": "极其猫Ⅲ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 6,
     "strength": 38,
     "requiredTech": "Military Science",
-    "upgradesTo": "极其猫四级",
+    "upgradesTo": "极其猫Ⅳ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Great General]",
@@ -271,7 +329,7 @@
     ]
   },
   {
-    "name": "极其猫四级",
+    "name": "极其猫Ⅳ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 7,
@@ -290,7 +348,7 @@
     "movement": 3,
     "strength": 18,
     "requiredTech": "Iron Working",
-    "upgradesTo": "大肥鱼二级",
+    "upgradesTo": "大肥鱼Ⅱ",
     "canBePromoted": true,
     "uniques": [
         "All adjacent units heal [10] HP when healing"
@@ -300,33 +358,33 @@
     ]
   },
   {
-    "name": "大肥鱼二级",
+    "name": "大肥鱼Ⅱ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 3,
     "strength": 28,
     "requiredTech": "Gunpowder",
-    "upgradesTo": "大肥鱼三级",
+    "upgradesTo": "大肥鱼Ⅲ",
     "canBePromoted": true,
     "uniques": [
       "All adjacent units heal [20] HP when healing"
     ]
   },
   {
-    "name": "大肥鱼三级",
+    "name": "大肥鱼Ⅲ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 4,
     "strength": 40,
     "requiredTech": "Biology",
-    "upgradesTo": "大肥鱼四级",
+    "upgradesTo": "大肥鱼Ⅳ",
     "canBePromoted": true,
     "uniques": [
       "All adjacent units heal [30] HP when healing"
     ]
   },
   {
-    "name": "大肥鱼四级",
+    "name": "大肥鱼Ⅳ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 4,
@@ -346,7 +404,7 @@
     "rangedStrength": 16,
     "range": 2,
     "requiredTech": "Philosophy",
-    "upgradesTo": "龙娘二级"
+    "upgradesTo": "龙娘Ⅱ"
     "canBePromoted": true,
     "uniques": [
         "[+10]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
@@ -357,7 +415,7 @@
     ]
   },
   {
-    "name": "龙娘二级",
+    "name": "龙娘Ⅱ",
     "unitType": "HeroUnit",
     "cost": 220,
     "movement": 3,
@@ -365,7 +423,7 @@
     "rangedStrength": 23,
     "range": 3,
     "requiredTech": "Education",
-    "upgradesTo": "龙娘三级",
+    "upgradesTo": "龙娘Ⅲ",
     "canBePromoted": true,
     "uniques": [
         "[+15]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
@@ -373,7 +431,7 @@
     ]
   },
   {
-    "name": "龙娘三级",
+    "name": "龙娘Ⅲ",
     "unitType": "HeroUnit",
     "cost": 300,
     "movement": 4,
@@ -381,7 +439,7 @@
     "rangedStrength": 35,
     "range": 3,
     "requiredTech": "Scientific Theory",
-    "upgradesTo": "龙娘四级",
+    "upgradesTo": "龙娘Ⅳ",
     "canBePromoted": true,
     "uniques": [
         "[+20]% Strength bonus for [{Land} {Military}] units within [2] tiles <when defending>",
@@ -389,7 +447,7 @@
     ]
   },
   {
-    "name": "龙娘四级",
+    "name": "龙娘Ⅳ",
     "unitType": "HeroUnit",
     "cost": 400,
     "movement": 4,

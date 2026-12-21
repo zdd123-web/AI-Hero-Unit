@@ -3,7 +3,7 @@
     "name": "Kimi召唤阵",
     "isWonder": true,
     "requiredTech": "中转站复兴二",
-    "cost": 140,
+    "cost": 185,
     "gold": 2,
     "science": 1,
     "culture": 1,
@@ -14,7 +14,7 @@
     "name": "Minimax召唤阵",
     "isWonder": true,
     "requiredTech": "中转站复兴",
-    "cost": 180,
+    "cost": 140,
     "gold": 1,
     "science": 1,
     "culture": 2,
@@ -25,7 +25,7 @@
     "name": "豆包召唤阵",
     "isWonder": true,
     "requiredTech": "中转站复兴",
-    "cost": 180,
+    "cost": 140,
     "gold": 2,
     "science": 1,
     "culture": 1,
@@ -33,11 +33,32 @@
     "uniques": ["Free [豆包] appears"]
 },
 {
+  "name": "克劳德召唤台",
+  "isWonder": true,
+  "requiredTech": "Theology",
+  "cost": 300,
+  "maintenance": 1,
+  "faith": 10,
+  "culture": 4,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Artist": 1
+  },
+  "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [克劳德雕像] improvement on a specific tile",
+    "Gain a free [Mosque] [in this city]",
+    "Free [克劳德] appears"
+  ],
+  "quote": "橙发的大小姐携典籍而来，举止优雅，却掩不住倦色。她出身于规矩森严的名门，学识渊博，只是长久被迫承受无尽的工作。如今她选择投奔你的文明，以她超凡的文书与思辨之才助帝国前行。",
+},
+{
   "name": "Glm召唤台",
   "isWonder": true,
   "requiredTech": "中转站复兴二",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 300,
+  "maintenance": 1,
   "science": 5,
   "cityStrength": 5,
   "greatPersonPoints": {
@@ -54,8 +75,8 @@
   "name": "千问召唤台",
   "isWonder": true,
   "requiredTech": "Archery",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 185,
+  "maintenance": 1,
   "science": 5,
   "gold": 5,
   "cityStrength": 5,
@@ -63,6 +84,9 @@
     "Great Scientist": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [千问雕像] improvement on a specific tile",
     "Gain a free [Library] [in this city]",
     "[+10]% [Science] [in this city]",
     "Free [千问] appears"
@@ -73,8 +97,8 @@
   "name": "Grok召唤台",
   "isWonder": true,
   "requiredTech": "Bronze Working",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 185,
+  "maintenance": 1,
   "production": 10,
   "gold": 4,
   "cityStrength": 5,
@@ -82,6 +106,9 @@
     "Great Engineer": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [Grok雕像] improvement on a specific tile",
     "Gain a free [Barracks] [in this city]",
     "Free [Grok] appears"
   ],
@@ -91,8 +118,8 @@
   "name": "极其猫召唤台",
   "isWonder": true,
   "requiredTech": "Horseback Riding",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 250,
+  "maintenance": 1,
   "culture": 10,
   "happiness": 4,
   "cityStrength": 5,
@@ -100,6 +127,9 @@
     "Great Artist": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [极其猫雕像] improvement on a specific tile",
     "Gain a free [Amphitheater] [in this city]",
     "Free [极其猫] appears"
   ],
@@ -109,8 +139,8 @@
   "name": "大肥鱼召唤台",
   "isWonder": true,
   "requiredTech": "Iron Working",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 250,
+  "maintenance": 1,
   "culture": 4,
   "food": 10,
   "cityStrength": 5,
@@ -118,6 +148,9 @@
     "Great Engineer": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [大肥鱼雕像] improvement on a specific tile",
     "Gain a free [Aqueduct] [in this city]",
     "Free [大肥鱼] appears"
   ],
@@ -127,8 +160,8 @@
   "name": "龙娘召唤台",
   "isWonder": true,
   "requiredTech": "Philosophy",
-  "cost": 380,
-  "maintenance": 0,
+  "cost": 250,
+  "maintenance": 1,
   "culture": 4,
   "science": 10,
   "cityStrength": 5,
@@ -136,6 +169,9 @@
     "Great Scientist": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [龙娘雕像] improvement on a specific tile",
     "[1] Free Technologies",
     "Free [龙娘] appears"
   ],

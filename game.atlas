@@ -6,140 +6,210 @@ filter: MipMapLinearLinear, MipMapLinearLinear
 repeat: none
 BuildingIcons/Grok召唤台
   rotate: false
-  xy: 328, 278
+  xy: 112, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+BuildingIcons/克劳德召唤台
+  rotate: false
+  xy: 436, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/千问召唤台
   rotate: false
-  xy: 652, 278
+  xy: 544, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/大肥鱼召唤台
   rotate: false
-  xy: 652, 170
+  xy: 652, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/极其猫召唤台
   rotate: false
-  xy: 868, 170
+  xy: 976, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/龙娘召唤台
   rotate: false
-  xy: 1192, 62
+  xy: 1408, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Bamboo Garden
+ImprovementIcons/Grok雕像
   rotate: false
-  xy: 4, 170
+  xy: 220, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Barricades
+TileSets/FantasyHex/Tiles/Grok雕像
   rotate: false
-  xy: 112, 278
+  xy: 220, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Doll Lumber House
+TileSets/HexaRealm/Tiles/Grok雕像
   rotate: false
-  xy: 220, 386
+  xy: 220, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Fishing Vessel
+ImprovementIcons/克劳德雕像
   rotate: false
-  xy: 4, 62
+  xy: 544, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Friendship With Wild Beasts
+TileSets/FantasyHex/Tiles/克劳德雕像
   rotate: false
-  xy: 112, 170
+  xy: 544, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Keystone
+TileSets/HexaRealm/Tiles/克劳德雕像
   rotate: false
-  xy: 436, 386
+  xy: 544, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Reichoen
+ImprovementIcons/千问雕像
   rotate: false
-  xy: 328, 62
+  xy: 652, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Relinquished Land Ownership
+TileSets/FantasyHex/Tiles/千问雕像
   rotate: false
-  xy: 436, 170
+  xy: 652, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-ImprovementIcons/Town
+TileSets/HexaRealm/Tiles/千问雕像
   rotate: false
-  xy: 544, 278
+  xy: 652, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/大肥鱼雕像
+  rotate: false
+  xy: 760, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/大肥鱼雕像
+  rotate: false
+  xy: 760, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/大肥鱼雕像
+  rotate: false
+  xy: 760, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/拍摄场地
   rotate: false
-  xy: 760, 170
+  xy: 868, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/拍摄场地
   rotate: false
-  xy: 760, 170
+  xy: 868, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/拍摄场地
   rotate: false
-  xy: 760, 170
+  xy: 868, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/极其猫雕像
+  rotate: false
+  xy: 760, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/极其猫雕像
+  rotate: false
+  xy: 760, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/极其猫雕像
+  rotate: false
+  xy: 760, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/豆包食堂
   rotate: false
-  xy: 1300, 386
+  xy: 1192, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/豆包食堂
   rotate: false
-  xy: 1300, 386
+  xy: 1192, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/豆包食堂
   rotate: false
-  xy: 1300, 386
+  xy: 1192, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+ImprovementIcons/龙娘雕像
+  rotate: false
+  xy: 1192, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Tiles/龙娘雕像
+  rotate: false
+  xy: 1192, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Tiles/龙娘雕像
+  rotate: false
+  xy: 1192, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -167,630 +237,700 @@ PolicyIcons/AI芯片
   index: -1
 PolicyIcons/智能家具
   rotate: false
-  xy: 868, 278
+  xy: 652, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/中转站复兴
   rotate: false
-  xy: 652, 386
+  xy: 436, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/中转站复兴三
   rotate: false
-  xy: 652, 386
+  xy: 436, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/中转站复兴二
   rotate: false
-  xy: 652, 386
+  xy: 436, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TechIcons/中转站复兴四
   rotate: false
-  xy: 652, 386
+  xy: 436, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/火焰
   rotate: false
-  xy: 868, 62
+  xy: 1084, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/火焰
   rotate: false
-  xy: 868, 62
+  xy: 1084, 386
   size: 100, 100
   orig: 100, 100
-  offset: 0, 0
-  index: -1
-TileSets/FantasyHex/Tiles/食堂
-  rotate: false
-  xy: 1300, 238
-  size: 32, 32
-  orig: 32, 32
-  offset: 0, 0
-  index: -1
-TileSets/HexaRealm/Tiles/食堂
-  rotate: false
-  xy: 1300, 238
-  size: 32, 32
-  orig: 32, 32
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Glm
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Glm三级
+TileSets/FantasyHex/Units/GlmⅡ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Glm二级
+TileSets/FantasyHex/Units/GlmⅢ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Glm四级
+TileSets/FantasyHex/Units/GlmⅣ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Glm
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Glm三级
+TileSets/HexaRealm/Units/GlmⅡ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Glm二级
+TileSets/HexaRealm/Units/GlmⅢ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Glm四级
+TileSets/HexaRealm/Units/GlmⅣ
   rotate: false
-  xy: 220, 278
+  xy: 4, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Grok
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Grok三级
+TileSets/FantasyHex/Units/GrokⅡ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Grok二级
+TileSets/FantasyHex/Units/GrokⅢ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/Grok四级
+TileSets/FantasyHex/Units/GrokⅣ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Grok
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Grok三级
+TileSets/HexaRealm/Units/GrokⅡ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Grok二级
+TileSets/HexaRealm/Units/GrokⅢ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/Grok四级
+TileSets/HexaRealm/Units/GrokⅣ
   rotate: false
-  xy: 112, 62
+  xy: 220, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Kimi
   rotate: false
-  xy: 220, 62
+  xy: 328, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Kimi
   rotate: false
-  xy: 220, 62
+  xy: 328, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/Minimax
   rotate: false
-  xy: 436, 278
+  xy: 220, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/Minimax
   rotate: false
-  xy: 436, 278
+  xy: 220, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/克劳德
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/克劳德Ⅱ
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/克劳德Ⅲ
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/FantasyHex/Units/克劳德Ⅳ
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/克劳德
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/克劳德Ⅱ
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/克劳德Ⅲ
+  rotate: false
+  xy: 220, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+TileSets/HexaRealm/Units/克劳德Ⅳ
+  rotate: false
+  xy: 220, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/千问
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/千问三级
+TileSets/FantasyHex/Units/千问Ⅱ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/千问二级
+TileSets/FantasyHex/Units/千问Ⅲ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/千问四级
+TileSets/FantasyHex/Units/千问Ⅳ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/千问
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/千问三级
+TileSets/HexaRealm/Units/千问Ⅱ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/千问二级
+TileSets/HexaRealm/Units/千问Ⅲ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/千问四级
+TileSets/HexaRealm/Units/千问Ⅳ
   rotate: false
-  xy: 436, 62
+  xy: 328, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/大肥鱼
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/大肥鱼三级
+TileSets/FantasyHex/Units/大肥鱼Ⅱ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/大肥鱼二级
+TileSets/FantasyHex/Units/大肥鱼Ⅲ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/大肥鱼四级
+TileSets/FantasyHex/Units/大肥鱼Ⅳ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/大肥鱼
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/大肥鱼三级
+TileSets/HexaRealm/Units/大肥鱼Ⅱ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/大肥鱼二级
+TileSets/HexaRealm/Units/大肥鱼Ⅲ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/大肥鱼四级
+TileSets/HexaRealm/Units/大肥鱼Ⅳ
   rotate: false
-  xy: 760, 386
+  xy: 436, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/极其猫
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/极其猫三级
+TileSets/FantasyHex/Units/极其猫Ⅱ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/极其猫二级
+TileSets/FantasyHex/Units/极其猫Ⅲ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/极其猫四级
+TileSets/FantasyHex/Units/极其猫Ⅳ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/极其猫
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/极其猫三级
+TileSets/HexaRealm/Units/极其猫Ⅱ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/极其猫二级
+TileSets/HexaRealm/Units/极其猫Ⅲ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/极其猫四级
+TileSets/HexaRealm/Units/极其猫Ⅳ
   rotate: false
-  xy: 976, 386
+  xy: 760, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/豆包
   rotate: false
-  xy: 1084, 170
+  xy: 976, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/豆包
   rotate: false
-  xy: 1084, 170
+  xy: 976, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/龙娘
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/龙娘三级
+TileSets/FantasyHex/Units/龙娘Ⅱ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/龙娘二级
+TileSets/FantasyHex/Units/龙娘Ⅲ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/FantasyHex/Units/龙娘四级
+TileSets/FantasyHex/Units/龙娘Ⅳ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/龙娘
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/龙娘三级
+TileSets/HexaRealm/Units/龙娘Ⅱ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/龙娘二级
+TileSets/HexaRealm/Units/龙娘Ⅲ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-TileSets/HexaRealm/Units/龙娘四级
+TileSets/HexaRealm/Units/龙娘Ⅳ
   rotate: false
-  xy: 1300, 278
+  xy: 1192, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Glm
   rotate: false
-  xy: 328, 386
+  xy: 112, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Glm三级
+UnitIcons/GlmⅡ
   rotate: false
-  xy: 328, 386
+  xy: 112, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Glm二级
+UnitIcons/GlmⅢ
   rotate: false
-  xy: 328, 386
+  xy: 112, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Glm四级
+UnitIcons/GlmⅣ
   rotate: false
-  xy: 328, 386
+  xy: 112, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Grok
   rotate: false
-  xy: 220, 170
+  xy: 4, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Grok三级
+UnitIcons/GrokⅡ
   rotate: false
-  xy: 220, 170
+  xy: 4, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Grok二级
+UnitIcons/GrokⅢ
   rotate: false
-  xy: 220, 170
+  xy: 4, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/Grok四级
+UnitIcons/GrokⅣ
   rotate: false
-  xy: 220, 170
+  xy: 4, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Kimi
   rotate: false
-  xy: 328, 170
+  xy: 112, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/Minimax
   rotate: false
-  xy: 544, 386
+  xy: 328, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/克劳德
+  rotate: false
+  xy: 328, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/克劳德Ⅱ
+  rotate: false
+  xy: 328, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/克劳德Ⅲ
+  rotate: false
+  xy: 328, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitIcons/克劳德Ⅳ
+  rotate: false
+  xy: 328, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/千问
   rotate: false
-  xy: 544, 170
+  xy: 436, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/千问三级
+UnitIcons/千问Ⅱ
   rotate: false
-  xy: 544, 170
+  xy: 436, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/千问二级
+UnitIcons/千问Ⅲ
   rotate: false
-  xy: 544, 170
+  xy: 436, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/千问四级
+UnitIcons/千问Ⅳ
   rotate: false
-  xy: 544, 170
+  xy: 436, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/大肥鱼
   rotate: false
-  xy: 544, 62
+  xy: 544, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/大肥鱼三级
+UnitIcons/大肥鱼Ⅱ
   rotate: false
-  xy: 544, 62
+  xy: 544, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/大肥鱼二级
+UnitIcons/大肥鱼Ⅲ
   rotate: false
-  xy: 544, 62
+  xy: 544, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/大肥鱼四级
+UnitIcons/大肥鱼Ⅳ
   rotate: false
-  xy: 544, 62
+  xy: 544, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/极其猫
   rotate: false
-  xy: 760, 62
+  xy: 868, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/极其猫三级
+UnitIcons/极其猫Ⅱ
   rotate: false
-  xy: 760, 62
+  xy: 868, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/极其猫二级
+UnitIcons/极其猫Ⅲ
   rotate: false
-  xy: 760, 62
+  xy: 868, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/极其猫四级
+UnitIcons/极其猫Ⅳ
   rotate: false
-  xy: 760, 62
+  xy: 868, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/豆包
   rotate: false
-  xy: 1192, 278
+  xy: 1084, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/龙娘
   rotate: false
-  xy: 1408, 386
+  xy: 1300, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/龙娘三级
+UnitIcons/龙娘Ⅱ
   rotate: false
-  xy: 1408, 386
+  xy: 1300, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/龙娘二级
+UnitIcons/龙娘Ⅲ
   rotate: false
-  xy: 1408, 386
+  xy: 1300, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitIcons/龙娘四级
+UnitIcons/龙娘Ⅳ
   rotate: false
-  xy: 1408, 386
+  xy: 1300, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -804,105 +944,105 @@ UnitPromotionIcons/Undead
   index: -1
 UnitPromotionIcons/天网
   rotate: false
-  xy: 760, 278
+  xy: 544, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/引火烧身
   rotate: false
-  xy: 868, 386
+  xy: 652, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/战术回复
   rotate: false
-  xy: 652, 62
+  xy: 760, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/欲火重生
   rotate: false
-  xy: 976, 278
+  xy: 868, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/火攻
   rotate: false
-  xy: 1084, 386
+  xy: 976, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/火遁
   rotate: false
-  xy: 976, 170
+  xy: 868, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/猛烈追击
   rotate: false
-  xy: 1084, 278
+  xy: 976, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/突袭 I
   rotate: false
-  xy: 1192, 386
+  xy: 1084, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/突袭 II
   rotate: false
-  xy: 1192, 386
+  xy: 1084, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/突袭 III
   rotate: false
-  xy: 1192, 386
+  xy: 1084, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/精准打击
   rotate: false
-  xy: 976, 62
+  xy: 1192, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/闪击战术
   rotate: false
-  xy: 1084, 62
+  xy: 1300, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 I
   rotate: false
-  xy: 1192, 170
+  xy: 1084, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 II
   rotate: false
-  xy: 1192, 170
+  xy: 1084, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 III
   rotate: false
-  xy: 1192, 170
+  xy: 1084, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
