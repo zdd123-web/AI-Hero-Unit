@@ -1,7 +1,10 @@
 [//"Triggers a [事件名] event"
   {
-    "name": "Start the game",
-    "text": "一次科研危机让人类社会回到了远古时代,但是AI也一同过来了,现在世界上存在着游离的AI娘散布在各处。建造奇观就可招募她们。英雄数量有限，其他文明同样可以争夺。",
+        "name": "Start the game",
+        "civilopediaText":[ 
+        {"extraImage":"Start the game", "imageSize":410},
+        {"text": "一次科研危机让人类社会回到了远古时代,但是AI也一同过来了,现在世界上存在着游离的AI娘散布在各处。建造奇观就可招募她们。英雄数量有限，其他文明同样可以争夺。"}
+      ],
     "choices": [
       {
         "text": "了解"
