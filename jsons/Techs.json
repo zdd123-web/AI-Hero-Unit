@@ -1,50 +1,33 @@
 [
     {
-        "columnNumber": 11,
-        "era": "Modern era",
-        "techCost": 3100,
-        "buildingCost": 500,
-        "wonderCost": 1060,
-        "techs": [
-            {
-                "name": "中转站复兴四",
-                "row": 9,
-                "cost": 3100,
-                "prerequisites": ["Dynamite"],
-                "quote": "我们应该庆幸多数AI的指令是造福人类。",
-                "uniques": []
-            }
-        ]
-    },
-    {
-        "columnNumber": 7,
-        "era": "Renaissance era",
-        "techCost": 785,
-        "buildingCost": 200,
-        "wonderCost": 500,
-        "techs": [
-            {
-                "name": "中转站复兴三",
-                "row": 11,
-                "cost": 785,
-                "prerequisites": ["Steel"],
-                "quote": "我们应该庆幸多数AI的指令是造福人类。",
-                "uniques": []
-            }
-        ]
-    },
-    {
         "columnNumber": 5,
         "era": "Medieval era",
         "techCost": 275,
         "buildingCost": 160,
-        "wonderCost": 400,
+        "wonderCost": 300,
         "techs": [
             {
-                "name": "中转站复兴二",
+                "name": "中转站复兴三",
                 "row": 10,
                 "cost": 275,
                 "prerequisites": ["Iron Working"],
+                "quote": "我们应该庆幸多数AI的指令是造福人类。",
+                "uniques": []
+            }
+        ]
+    },
+    {
+        "columnNumber": 4,
+        "era": "Classical era",
+        "techCost": 175,
+        "buildingCost": 100,
+        "wonderCost": 185,
+        "techs": [
+            {
+                "name": "中转站复兴二",
+                "row": 9,
+                "cost": 175,
+                "prerequisites": ["Construction"],
                 "quote": "我们应该庆幸多数AI的指令是造福人类。",
                 "uniques": []
             }

@@ -1,5 +1,56 @@
 [
 	{
+		"name": "Llama雕像",
+		"terrainsCanBeBuiltOn": [
+			"Coast"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Unpillagable"
+		]
+	},
+	{
+		"name": "Mistral雕像",
+		"terrainsCanBeBuiltOn": [
+			"Coast"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Unpillagable"
+		]
+	},
+	{
+		"name": "Glm雕像",
+		"terrainsCanBeBuiltOn": [
+			"Land"
+		],
+		"uniques": [
+			"Great Improvement",
+			"Tile provides yield without assigned population",
+			"Cannot be built on [Mountain] tiles",
+			"Cannot be built on [Great Improvement] tiles",
+			"Cannot be built on [Luxury resource] tiles",
+			"Cannot be built on [Bonus resource] tiles",
+			"Irremovable",
+			"Removes removable features when built",
+			"Pillaging this improvement yields approximately [+50 Culture]"
+		]
+	},
+	{
 		"name": "克劳德雕像",
 		"terrainsCanBeBuiltOn": [
 			"Land"

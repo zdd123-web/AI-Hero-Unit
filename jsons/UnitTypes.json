@@ -1,5 +1,19 @@
 [
     {
+        "name": "Water Hero",
+        "movementType": "Water",
+        "uniques": [
+            "Comment [所有水上英雄单位自带基础效果]",
+            "Can move after attacking",
+            "Never appears as a Barbarian unit",
+            "Unbuildable",
+            "Cannot be purchased"
+        ],
+        "civilopediaText": [
+        {"text": "水上英雄，强大的水上作战单位。"}
+        ]
+    },
+    {
         "name": "HeroUnit",
         "movementType": "Land",
         "uniques": [
@@ -18,7 +32,6 @@
         "movementType": "Land",
         "uniques": [
             "Comment [所有平民英雄自带基础效果]",
-            "[+15]% Strength bonus for [HeroUnit] units within [0] tiles",
             "Cannot be purchased",
             "Unbuildable",
             "Never appears as a Barbarian unit"

@@ -1,13 +1,24 @@
 [
 {
-    "name": "Kimi召唤阵",
+    "name": "文心召唤阵",
     "isWonder": true,
     "requiredTech": "中转站复兴二",
-    "cost": 185,
-    "gold": 2,
-    "science": 1,
+    "cost": 160,
+    "gold": 1,
+    "science": 2,
     "culture": 1,
     "happiness": 1,
+    "uniques": ["Free [文心] appears"]
+},
+{
+    "name": "Kimi召唤阵",
+    "isWonder": true,
+    "requiredTech": "中转站复兴三",
+    "cost": 185,
+    "gold": 1,
+    "science": 1,
+    "culture": 1,
+    "happiness": 2,
     "uniques": ["Free [Kimi] appears"]
 },
 {
@@ -33,6 +44,50 @@
     "uniques": ["Free [豆包] appears"]
 },
 {
+  "name": "Llama召唤台",
+  "isWonder": true,
+  "requiredTech": "Compass",
+  "cost": 185,
+  "maintenance": 1,
+  "science": 8,
+  "gold": 5,
+  "culture": 1,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Merchant": 1
+  },
+  "uniques": [
+    "Must be next to [Coast]",
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [Llama雕像] improvement on a specific tile",
+    "Gain a free [Harbor] [in this city]",
+    "Free [Llama] appears"
+  ]
+},
+{
+  "name": "Mistral召唤台",
+  "isWonder": true,
+  "requiredTech": "Optics",
+  "cost": 185,
+  "maintenance": 1,
+  "food": 8,
+  "production": 5,
+  "culture": 1,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Merchant": 1
+  },
+  "uniques": [
+    "Must be next to [Coast]",
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [Mistral雕像] improvement on a specific tile",
+    "Gain a free [Lighthouse] [in this city]",
+    "Free [Mistral] appears"
+  ]
+},
+{
   "name": "克劳德召唤台",
   "isWonder": true,
   "requiredTech": "Theology",
@@ -56,8 +111,8 @@
 {
   "name": "Glm召唤台",
   "isWonder": true,
-  "requiredTech": "中转站复兴二",
-  "cost": 300,
+  "requiredTech": "中转站复兴三",
+  "cost": 185,
   "maintenance": 1,
   "science": 5,
   "cityStrength": 5,
@@ -65,6 +120,9 @@
     "Great Scientist": 1
   },
   "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [Glm雕像] improvement on a specific tile",
     "Gain a free [University] [in this city]",
     "Free [Glm] appears"
   ],

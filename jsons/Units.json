@@ -1,5 +1,112 @@
 [
   {
+    "name": "Llama",
+    "unitType": "Water Hero",
+    "cost": 150,
+    "movement": 3,
+    "strength": 20,
+    "rangedStrength": 21,
+    "range": 2,
+    "requiredTech": "Compass",
+    "canBePromoted": true,
+    "Upgrades to": "LlamaⅡ",
+    "uniques": [
+         "[+10]% Strength bonus for [{Water} {Military}] units within [2] tiles <when defending>",
+        "[+25]% XP gained from combat",
+         "Cannot enter ocean tiles"
+    ]
+    "civilopediaText": [
+        {"text": "水上英雄单位。属于独立英雄分类。"}
+    ]
+  },
+  {
+    "name": "LlamaⅡ",
+    "unitType": "Water Hero",
+    "cost": 220,
+    "movement": 4,
+    "strength": 30,
+    "rangedStrength": 32,
+    "range": 3,
+    "requiredTech": "Navigation",
+    "canBePromoted": true,
+    "Upgrades to": "LlamaⅢ",
+    "uniques": [
+        "[+15]% Strength bonus for [{Water} {Military}] units within [2] tiles <when defending>",
+        "[+25]% XP gained from combat"]
+  },
+  {
+    "name": "LlamaⅢ",
+    "unitType": "Water Hero",
+    "cost": 300,
+    "movement": 5,
+    "strength": 60,
+    "rangedStrength": 60,
+    "range": 3,
+    "requiredTech": "Electronics",
+    "canBePromoted": true,
+    "uniques": ["[+1] Sight",
+        "[+20]% Strength bonus for [{Water} {Military}] units within [2] tiles <when defending>",
+        "[+25]% XP gained from combat"]
+  },
+  {
+    "name": "Mistral",
+    "unitType": "Water Hero",
+    "cost": 150,
+    "movement": 4,
+    "strength": 14,
+    "requiredTech": "Optics",
+    "canBePromoted": true,
+    "Upgrades to": "MistralⅡ",
+    "uniques": [
+         "[+10]% Strength bonus for [{Water} {Military}] units within [2] tiles <when attacking>",
+         "Cannot enter ocean tiles"
+    ]
+    "civilopediaText": [
+        {"text": "水上英雄单位。属于独立英雄分类。"}
+    ]
+  },
+  {
+    "name": "MistralⅡ",
+    "unitType": "Water Hero",
+    "cost": 220,
+    "movement": 4,
+    "strength": 24,
+    "requiredTech": "Astronomy",
+    "canBePromoted": true,
+    "Upgrades to": "MistralⅢ",
+    "uniques": ["[+1] Sight",
+        "[+15]% Strength bonus for [{Water} {Military}] units within [2] tiles <when attacking>",
+        "Withdraws before melee combat <with [50]% chance>"]
+  },
+  {
+    "name": "MistralⅢ",
+    "unitType": "Water Hero",
+    "cost": 300,
+    "movement": 5,
+    "strength": 50,
+    "requiredTech": "Steam Power",
+    "canBePromoted": true,
+    "Upgrades to": "MistralⅣ",
+    "uniques": [
+        "[+20]% Strength bonus for [{Water} {Military}] units within [2] tiles <when attacking>",
+        "[+33]% Strength <vs cities><when attacking>"]
+  },
+  {
+    "name": "MistralⅣ",
+    "unitType": "Water Hero",
+    "cost": 400,
+    "movement": 5,
+    "strength": 60,
+    "requiredTech": "Combustion",
+    "canBePromoted": true,
+    "uniques": ["Can see invisible [Submarine] units",
+         "[40]% chance to intercept air attacks",
+         "Withdraws before melee combat <with [50]% chance>",
+         "[+20]% Strength bonus for [{Water} {Military}] units within [2] tiles <when attacking>",
+         "[+100]% Strength <vs [Submarine] units>"
+    ]
+  },
+  {
     "name": "克劳德",
     "unitType": "HeroUnit",
     "cost": 150,
@@ -19,7 +126,7 @@
   {
     "name": "克劳德Ⅱ",
     "unitType": "HeroUnit",
-    "cost": 150,
+    "cost": 220,
     "movement": 3,
     "strength": 24,
     "requiredTech": "Acoustics",
@@ -33,7 +140,7 @@
   {
     "name": "克劳德Ⅲ",
     "unitType": "HeroUnit",
-    "cost": 150,
+    "cost": 300,
     "movement": 4,
     "strength": 36,
     "requiredTech": "Electricity",
@@ -47,7 +154,7 @@
   {
     "name": "克劳德Ⅳ",
     "unitType": "HeroUnit",
-    "cost": 150,
+    "cost": 400,
     "movement": 4,
     "strength": 60,
     "requiredTech": "Radar",
@@ -65,12 +172,12 @@
     "strength": 12,
     "rangedStrength": 15,
     "range": 2,
-    "requiredTech": "中转站复兴二",
+    "requiredTech": "中转站复兴三",
     "upgradesTo": "GlmⅡ",
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
-        "[+20]% Strength <when stacked with a [Kimi] unit>",
+        "[+10]% Strength <when stacked with a [Kimi] unit>",
         "[+10]% Strength <for [Glm] units> <when fighting in [Enemy Land] tiles>"
 ]
     "civilopediaText": [
@@ -90,7 +197,7 @@
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
-        "[+25]% Strength <when stacked with a [Kimi] unit>",
+        "[+15]% Strength <when stacked with a [Kimi] unit>",
         "[+15]% Strength <for [Glm] units> <when fighting in [Enemy Land] tiles>"
     ]
   },
@@ -107,7 +214,7 @@
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
-        "[+30]% Strength <when stacked with a [Kimi] unit>",
+        "[+20]% Strength <when stacked with a [Kimi] unit>",
         "[+20]% Strength <for [Glm] units> <when fighting in [Enemy Land] tiles>"
     ]
   },
@@ -123,18 +230,30 @@
     "canBePromoted": true,
     "uniques": [
         "Transfer Movement to [Kimi]",
-        "[+35]% Strength <when stacked with a [Kimi] unit>",
+        "[+25]% Strength <when stacked with a [Kimi] unit>",
         "[+20]% Strength <for [Glm] units> <when fighting in [Enemy Land] tiles>"
     ]
   },
 {
-    "name": "Kimi",
+    "name": "文心",
     "unitType": "Civilian Hero",
-    "movement": 3,
+    "movement": 4,
     "requiredTech": "中转站复兴二",
     "uniques": [
         "Limited to [1] per Civilization",
-        "Can build [All] improvements on tiles",
+        "Can build [Land] improvements on tiles",
+        "Can build [All Road] improvements on tiles",
+        "[-20]% Strength for enemy [Military] units in adjacent [All] tiles"
+    ]
+},
+{
+    "name": "Kimi",
+    "unitType": "Civilian Hero",
+    "movement": 3,
+    "requiredTech": "中转站复兴三",
+    "uniques": [
+        "Limited to [1] per Civilization",
+        "Can build [Land] improvements on tiles",
         "Can build [All Road] improvements on tiles",
         "[-25]% construction time for [All] improvements"
     ]
@@ -147,7 +266,7 @@
     "uniques": [
         "Can build [拍摄场地] improvements on tiles",
         "Limited to [1] per Civilization",
-        "Can build [All] improvements on tiles",
+        "Can build [Land] improvements on tiles",
         "Can build [All Road] improvements on tiles"
     ]
 },
@@ -159,7 +278,7 @@
     "uniques": [
         "Can build [豆包食堂] improvements on tiles",
         "Limited to [1] per Civilization",
-        "Can build [All] improvements on tiles",
+        "Can build [Land] improvements on tiles",
         "Can build [All Road] improvements on tiles"
     ]
 },
@@ -217,8 +336,8 @@
     "requiredTech": "Flight",
     "canBePromoted": true,
     "uniques": [
-        "[+50]% Strength <when defending>"
-        "[+3] Sight"
+        "[+40]% Strength <when defending>"
+        "[+4] Sight"
     ]
   },
 {

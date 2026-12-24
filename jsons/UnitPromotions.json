@@ -27,7 +27,8 @@
     "row": 12,
     "column": 3,
     "uniques": [
-  "Turn this tile into a [火焰] tile <for every adjacent [All]> <upon defeating a [All] unit>"
+  "Turn this tile into a [火焰] tile <for every adjacent [All]> <upon defeating a [All] unit>",
+  "Turn this tile into a [火焰] tile <for every adjacent [All]> <upon damaging a [All] unit>"
     ]
   },
   {
@@ -96,6 +97,7 @@
     "row": 11,
     "column": 1,
     "uniques": [
+      "[This Unit] heals [25] HP",
       "[+10]% Strength <when attacking>"
     ]
   },
@@ -126,6 +128,7 @@
     "row": 11,
     "column": 4,
     "uniques": [
+      "[This Unit] heals [25] HP",
       "[+10]% Strength <when defending>"
     ]
   },
@@ -136,7 +139,7 @@
     "row": 12,
     "column": 4,
     "uniques": [
-      "[+10]% Strength <when defending>",
+      "[+10]% Strength <when defending>" ,
       "[This Unit] heals [10] HP <upon ending a turn in a [Rough terrain] tile>"
     ]
   },
@@ -144,6 +147,139 @@
     "name": "防守 III",
     "prerequisites":["防守 II"],
     "unitTypes": ["HeroUnit"],
+    "row": 13,
+    "column": 4,
+    "uniques": [
+      "[+20]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "精准打击",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["Water Hero"],
+    "row": 14,
+    "column": 3,
+    "uniques": [
+      "Ranged attacks may be performed over obstacles"
+    ]
+  },
+  {
+    "name": "天网",
+    "prerequisites": ["突袭 II", "防守 II"],
+    "unitTypes": ["Water Hero"],
+    "row": 13,
+    "column": 3,
+    "uniques": [
+      "Can see over obstacles",
+      "[+1] Sight"
+    ]
+  },
+  {
+    "name": "闪击战术",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["Water Hero"],
+    "row": 14,
+    "column": 1,
+    "uniques": [
+      "[1] additional attacks per turn"
+    ]
+  },
+  {
+    "name": "战术回复",
+    "prerequisites": ["突袭 III", "防守 III"],
+    "unitTypes": ["Water Hero"],
+    "row": 14,
+    "column": 2,
+    "uniques": [
+      "Unit will heal every turn, even if it performs an action"
+    ]
+  },
+  {
+    "name": "猛烈追击",
+    "prerequisites": ["突袭 II", "防守 II"],
+    "unitTypes": ["Water Hero"],
+    "row": 13,
+    "column": 2,
+    "uniques": [
+      "[+30]% Strength <vs [Wounded] units>"
+    ]
+  },
+  {
+    "name": "欲火重生",
+    "unitTypes": ["Water Hero"],
+    "row": 10,
+    "column": 0,
+    "uniques": [
+      "[This Unit] heals [50] HP",
+      "Doing so will consume this opportunity to choose a Promotion"
+    ]
+  },
+  {
+    "name": "急行军",
+    "unitTypes": ["Water Hero"],
+    "row": 10,
+    "column": 1,
+    "uniques": [
+      "[+1] Movement",
+      "Ignores terrain cost"
+    ]
+  },
+  {
+    "name": "突袭 I",
+    "unitTypes": ["Water Hero"],
+    "row": 11,
+    "column": 1,
+    "uniques": [
+      "[This Unit] heals [25] HP",
+      "[+10]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "突袭 II",
+    "prerequisites":["突袭 I"],
+    "unitTypes": ["Water Hero"],
+    "row": 12,
+    "column": 1,
+    "uniques": [
+      "[+10]% Strength <when attacking>",
+      "Heals [10] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "突袭 III",
+    "prerequisites":["突袭 II"],
+    "unitTypes": ["Water Hero"],
+    "row": 13,
+    "column": 1,
+    "uniques": [
+      "[+20]% Strength <when attacking>"
+    ]
+  },
+  {
+    "name": "防守 I",
+    "unitTypes": ["Water Hero"],
+    "row": 11,
+    "column": 4,
+    "uniques": [
+      "[This Unit] heals [25] HP",
+      "[+10]% Strength <when defending>"
+    ]
+  },
+  {
+    "name": "防守 II",
+    "prerequisites":["防守 I"],
+    "unitTypes": ["Water Hero"],
+    "row": 12,
+    "column": 4,
+    "uniques": [
+      "[+10]% Strength <when defending>",
+      "Heals [10] damage if it kills a unit"
+    ]
+  },
+  {
+    "name": "防守 III",
+    "prerequisites":["防守 II"],
+    "unitTypes": ["Water Hero"],
     "row": 13,
     "column": 4,
     "uniques": [

@@ -1,0 +1,8 @@
+[
+     //增强词条
+     {
+         "name": "荣耀护卫",
+         "type": "Enhancer",
+         "uniques": ["[+20]% Strength <within [3] tiles of a [Great Improvement]> <for [Military] units>"]
+     }
+ ]
