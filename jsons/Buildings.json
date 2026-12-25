@@ -47,7 +47,7 @@
   "name": "Llama召唤台",
   "isWonder": true,
   "requiredTech": "Compass",
-  "cost": 185,
+  "cost": 300,
   "maintenance": 1,
   "science": 8,
   "gold": 5,

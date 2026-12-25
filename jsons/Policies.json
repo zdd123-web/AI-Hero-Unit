@@ -75,6 +75,7 @@
         "priorities": {
         },
         "uniques": [
+            "Earn [100]% of killed [Military] unit's [Cost] as [Culture]",
             "[+33]% Strength <vs [Barbarian] units>",
             "Gain a free [Barracks] [in capital]",
             "Notified of new Barbarian encampments"

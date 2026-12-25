@@ -154,20 +154,20 @@
     ]
   },
   {
-    "name": "精准打击",
-    "prerequisites": ["突袭 III", "防守 III"],
+    "name": "精准射击",
+    "prerequisites": ["突击 III", "防御 III"],
     "unitTypes": ["Water Hero"],
-    "row": 14,
+    "row": 17,
     "column": 3,
     "uniques": [
       "Ranged attacks may be performed over obstacles"
     ]
   },
   {
-    "name": "天网",
-    "prerequisites": ["突袭 II", "防守 II"],
+    "name": "超视",
+    "prerequisites": ["突击 II", "防御 II"],
     "unitTypes": ["Water Hero"],
-    "row": 13,
+    "row": 16,
     "column": 3,
     "uniques": [
       "Can see over obstacles",
@@ -175,39 +175,39 @@
     ]
   },
   {
-    "name": "闪击战术",
-    "prerequisites": ["突袭 III", "防守 III"],
+    "name": "闪电战术",
+    "prerequisites": ["突击 III", "防御 III"],
     "unitTypes": ["Water Hero"],
-    "row": 14,
+    "row": 18,
     "column": 1,
     "uniques": [
       "[1] additional attacks per turn"
     ]
   },
   {
-    "name": "战术回复",
-    "prerequisites": ["突袭 III", "防守 III"],
+    "name": "战术维修",
+    "prerequisites": ["突击 III", "防御 III"],
     "unitTypes": ["Water Hero"],
-    "row": 14,
+    "row": 17,
     "column": 2,
     "uniques": [
       "Unit will heal every turn, even if it performs an action"
     ]
   },
   {
-    "name": "猛烈追击",
-    "prerequisites": ["突袭 II", "防守 II"],
+    "name": "猛烈追打",
+    "prerequisites": ["突击 II", "防御 II"],
     "unitTypes": ["Water Hero"],
-    "row": 13,
+    "row": 16,
     "column": 2,
     "uniques": [
       "[+30]% Strength <vs [Wounded] units>"
     ]
   },
   {
-    "name": "欲火重生",
+    "name": "紧急维修",
     "unitTypes": ["Water Hero"],
-    "row": 10,
+    "row": 14,
     "column": 0,
     "uniques": [
       "[This Unit] heals [50] HP",
@@ -215,19 +215,19 @@
     ]
   },
   {
-    "name": "急行军",
+    "name": "急速航行",
     "unitTypes": ["Water Hero"],
-    "row": 10,
-    "column": 1,
+    "row": 15,
+    "column": 0,
     "uniques": [
       "[+1] Movement",
       "Ignores terrain cost"
     ]
   },
   {
-    "name": "突袭 I",
+    "name": "突击 I",
     "unitTypes": ["Water Hero"],
-    "row": 11,
+    "row": 15,
     "column": 1,
     "uniques": [
       "[This Unit] heals [25] HP",
@@ -235,10 +235,10 @@
     ]
   },
   {
-    "name": "突袭 II",
-    "prerequisites":["突袭 I"],
+    "name": "突击 II",
+    "prerequisites":["突击 I"],
     "unitTypes": ["Water Hero"],
-    "row": 12,
+    "row": 16,
     "column": 1,
     "uniques": [
       "[+10]% Strength <when attacking>",
@@ -246,19 +246,19 @@
     ]
   },
   {
-    "name": "突袭 III",
-    "prerequisites":["突袭 II"],
+    "name": "突击 III",
+    "prerequisites":["突击 II"],
     "unitTypes": ["Water Hero"],
-    "row": 13,
+    "row": 17,
     "column": 1,
     "uniques": [
       "[+20]% Strength <when attacking>"
     ]
   },
   {
-    "name": "防守 I",
+    "name": "防御 I",
     "unitTypes": ["Water Hero"],
-    "row": 11,
+    "row": 15,
     "column": 4,
     "uniques": [
       "[This Unit] heals [25] HP",
@@ -266,10 +266,10 @@
     ]
   },
   {
-    "name": "防守 II",
-    "prerequisites":["防守 I"],
+    "name": "防御 II",
+    "prerequisites":["防御 I"],
     "unitTypes": ["Water Hero"],
-    "row": 12,
+    "row": 16,
     "column": 4,
     "uniques": [
       "[+10]% Strength <when defending>",
@@ -277,10 +277,10 @@
     ]
   },
   {
-    "name": "防守 III",
-    "prerequisites":["防守 II"],
+    "name": "防御 III",
+    "prerequisites":["防御 II"],
     "unitTypes": ["Water Hero"],
-    "row": 13,
+    "row": 17,
     "column": 4,
     "uniques": [
       "[+20]% Strength <when defending>"
