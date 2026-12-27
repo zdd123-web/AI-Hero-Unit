@@ -11,5 +11,56 @@
         "uniques": []
       }
     ]
-  }
+  },
+  {
+        "name": "AI娘争夺",
+        "civilopediaText":[ 
+        {"extraImage":"千问简影", "imageSize":410},
+        {"text": "AI娘是按照人类的喜好设计的在这个时代毫无疑问是大美人,并且他们还有极高的处理政务能力我们应该加入抢夺行列。"}
+      ],
+    "choices": [
+      {
+        "text": "给我点齐兵马"
+        "uniques": ["[2] free [Horseman] units appear"]
+      },
+      {
+        "text": "我们先开发土地"
+        "uniques": ["[1] free [Worker] units appear",
+            "[1] free [Settler] units appear"]
+      },
+      {
+        "text": "我不想鸟它"
+        "uniques": []
+      }
+    ]
+  },
+  {
+        "name": "AI娘安排",
+        "civilopediaText":[ 
+        {"extraImage":"千问简影", "imageSize":410},
+        {"text": "试问你拥有AI娘后会让她干什么呢"}
+      ],
+    "choices": [
+      {
+        "text": "安排进后宫怎么样?"
+        "uniques": ["[+2] Happiness [in the capital]"]
+      },
+      {
+        "text": "当然是让她去处理政务了"
+        "uniques": ["[+2] Science [in the capital]"]
+      },
+      {
+        "text": "让她去安排外交事宜吧"
+        "uniques": ["[+2] Culture [in the capital]"]
+      },
+      {
+        "text": "让她去高效的安排工人工作"
+        "uniques": ["[+2] Production [in the capital]"]
+      },
+      {
+        "text": "先让她去检查农业吧"
+        "uniques": ["[+2] Food [in the capital]"]
+      },
+    ]
+  },
 ]

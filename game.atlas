@@ -83,14 +83,14 @@ BuildingIcons/极其猫召唤台
   index: -1
 BuildingIcons/豆包召唤阵
   rotate: false
-  xy: 1516, 170
+  xy: 1624, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 BuildingIcons/龙娘召唤台
   rotate: false
-  xy: 1840, 386
+  xy: 1732, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -286,42 +286,42 @@ TileSets/HexaRealm/Tiles/极其猫雕像
   index: -1
 ImprovementIcons/豆包食堂
   rotate: false
-  xy: 1624, 278
+  xy: 1732, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/豆包食堂
   rotate: false
-  xy: 1624, 278
+  xy: 1732, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/豆包食堂
   rotate: false
-  xy: 1624, 278
+  xy: 1732, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 ImprovementIcons/龙娘雕像
   rotate: false
-  xy: 1624, 62
+  xy: 1840, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Tiles/龙娘雕像
   rotate: false
-  xy: 1624, 62
+  xy: 1840, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/龙娘雕像
   rotate: false
-  xy: 1624, 62
+  xy: 1840, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -375,23 +375,16 @@ TechIcons/中转站复兴二
   orig: 100, 100
   offset: 0, 0
   index: -1
-TechIcons/中转站复兴四
-  rotate: false
-  xy: 760, 386
-  size: 100, 100
-  orig: 100, 100
-  offset: 0, 0
-  index: -1
 TileSets/FantasyHex/Tiles/火焰
   rotate: false
-  xy: 1408, 278
+  xy: 1300, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Tiles/火焰
   rotate: false
-  xy: 1408, 278
+  xy: 1300, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -874,70 +867,70 @@ TileSets/HexaRealm/Units/极其猫Ⅳ
   index: -1
 TileSets/FantasyHex/Units/豆包
   rotate: false
-  xy: 1624, 386
+  xy: 1408, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/豆包
   rotate: false
-  xy: 1624, 386
+  xy: 1408, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/龙娘
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/龙娘Ⅱ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/龙娘Ⅲ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/FantasyHex/Units/龙娘Ⅳ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/龙娘
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/龙娘Ⅱ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/龙娘Ⅲ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 TileSets/HexaRealm/Units/龙娘Ⅳ
   rotate: false
-  xy: 1624, 170
+  xy: 1840, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -1182,35 +1175,35 @@ UnitIcons/极其猫Ⅳ
   index: -1
 UnitIcons/豆包
   rotate: false
-  xy: 1408, 62
+  xy: 1516, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/龙娘
   rotate: false
-  xy: 1732, 278
+  xy: 1624, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/龙娘Ⅱ
   rotate: false
-  xy: 1732, 278
+  xy: 1624, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/龙娘Ⅲ
   rotate: false
-  xy: 1732, 278
+  xy: 1624, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitIcons/龙娘Ⅳ
   rotate: false
-  xy: 1732, 278
+  xy: 1624, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
@@ -1229,6 +1222,13 @@ UnitPromotionIcons/天网
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitPromotionIcons/超视
+  rotate: false
+  xy: 868, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/引火烧身
   rotate: false
   xy: 976, 170
@@ -1236,35 +1236,56 @@ UnitPromotionIcons/引火烧身
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/战术回复
+UnitPromotionIcons/战术维修
   rotate: false
   xy: 1084, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/欲火重生
+UnitPromotionIcons/火攻
   rotate: false
   xy: 1192, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/火攻
+UnitPromotionIcons/火遁
   rotate: false
-  xy: 1300, 170
+  xy: 1408, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/火遁
+UnitPromotionIcons/猛烈追击
   rotate: false
   xy: 1516, 386
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-UnitPromotionIcons/猛烈追击
+UnitPromotionIcons/猛烈追打
+  rotate: false
+  xy: 1516, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/突击 I
+  rotate: false
+  xy: 1300, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/突击 II
+  rotate: false
+  xy: 1300, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/突击 III
   rotate: false
   xy: 1300, 62
   size: 100, 100
@@ -1292,6 +1313,13 @@ UnitPromotionIcons/突袭 III
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitPromotionIcons/精准射击
+  rotate: false
+  xy: 1516, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/精准打击
   rotate: false
   xy: 1516, 278
@@ -1299,30 +1327,65 @@ UnitPromotionIcons/精准打击
   orig: 100, 100
   offset: 0, 0
   index: -1
+UnitPromotionIcons/紧急维修
+  rotate: false
+  xy: 1624, 386
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 UnitPromotionIcons/闪击战术
   rotate: false
-  xy: 1732, 386
+  xy: 1516, 62
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/闪电战术
+  rotate: false
+  xy: 1516, 62
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 I
   rotate: false
-  xy: 1516, 62
+  xy: 1624, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 II
   rotate: false
-  xy: 1516, 62
+  xy: 1624, 170
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
 UnitPromotionIcons/防守 III
   rotate: false
-  xy: 1516, 62
+  xy: 1624, 170
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/防御 I
+  rotate: false
+  xy: 1732, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/防御 II
+  rotate: false
+  xy: 1732, 278
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+UnitPromotionIcons/防御 III
+  rotate: false
+  xy: 1732, 278
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
