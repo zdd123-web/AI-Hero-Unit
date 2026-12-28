@@ -301,6 +301,12 @@
                                   ]
 	},
                 {
+	"name": "流民",
+	"uniques": [
+	     "Earn [-50]% of the damage done to [All] units as [Gold]"
+	]
+      },
+                {
 	"name": "引火烧身",
 	"uniques": [
 		  "Turn this tile into a [火焰] tile <upon turn start>",

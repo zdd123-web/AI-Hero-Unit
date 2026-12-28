@@ -1,5 +1,67 @@
 [
   {
+    "name": "混元",
+    "unitType": "HeroUnit",
+    "cost": 150,
+    "movement": 3,
+    "strength": 14,
+    "requiredTech": "Mathematics",
+    "canBePromoted": true,
+    "Upgrades to": "混元Ⅱ",
+    "uniques": [
+        "[+50]% Strength <vs cities><when attacking>",
+        "Invisible to non-adjacent units"
+    ]
+    "civilopediaText": [
+        {"text": "英雄单位。属于独立英雄分类。"}
+    ]
+  },
+  {
+    "name": "混元Ⅱ",
+    "unitType": "HeroUnit",
+    "cost": 220,
+    "movement": 3,
+    "strength": 24,
+    "requiredTech": "Physics",
+    "canBePromoted": true,
+    "Upgrades to": "混元德Ⅲ",
+    "uniques": [
+        "[+100]% Strength <vs cities><when attacking>",
+        "Invisible to non-adjacent units"
+    ]
+  },
+  {
+    "name": "混元Ⅲ",
+    "unitType": "HeroUnit",
+    "cost": 300,
+    "movement": 4,
+    "strength": 30,
+    "rangedStrength": 34,
+    "range": 3,
+    "requiredTech": "Fertilizer",
+    "canBePromoted": true,
+    "Upgrades to": "混元Ⅳ",
+    "uniques": [
+        "[+150]% Strength <vs cities><when attacking>",
+        "Invisible to non-adjacent units"
+    ]
+  },
+  {
+    "name": "混元Ⅳ",
+    "unitType": "HeroUnit",
+    "cost": 400,
+    "movement": 4,
+    "strength": 45,
+    "rangedStrength": 60,
+    "range": 3,
+    "requiredTech": "Rocketry",
+    "canBePromoted": true,
+    "uniques": [
+        "[+200]% Strength <vs cities><when attacking>",
+        "Invisible to non-adjacent units"
+    ]
+  },
+  {
     "name": "Llama",
     "unitType": "Water Hero",
     "cost": 150,
@@ -336,7 +398,7 @@
     "requiredTech": "Flight",
     "canBePromoted": true,
     "uniques": [
-        "[+40]% Strength <when defending>"
+        "[+50]% Strength <when defending>"
         "[+4] Sight"
     ]
   },

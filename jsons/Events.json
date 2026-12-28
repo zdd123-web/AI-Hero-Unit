@@ -43,24 +43,74 @@
     "choices": [
       {
         "text": "安排进后宫怎么样?"
-        "uniques": ["[+2] Happiness [in the capital]"]
+        "uniques": ["[+2 Happiness] [in capital] <for [1000] turns>"]
       },
       {
         "text": "当然是让她去处理政务了"
-        "uniques": ["[+2] Science [in the capital]"]
+        "uniques": ["[+2 Science] [in capital] <for [1000] turns>"]
       },
       {
         "text": "让她去安排外交事宜吧"
-        "uniques": ["[+2] Culture [in the capital]"]
+        "uniques": ["[+2 Culture] [in capital] <for [1000] turns>"]
       },
       {
         "text": "让她去高效的安排工人工作"
-        "uniques": ["[+2] Production [in the capital]"]
+        "uniques": ["[+2 Production] [in capital] <for [1000] turns>"]
       },
       {
         "text": "先让她去检查农业吧"
-        "uniques": ["[+2] Food [in the capital]"]
+        "uniques": ["[+2 Food] [in capital] <for [1000] turns>"]
       },
     ]
   },
+  {
+        "name": "天灾人祸",
+        "civilopediaText":[ 
+        {"extraImage":"雪天", "imageSize":410},
+        {"text": "天灾人祸在古代是难以解决的,即使你拥有AI也并不代表你就有足够的生产力。现在你进入了某一类灾荒年间,你决定..."}
+      ],
+    "choices": [
+      {
+        "text": "开仓放粮"
+        "uniques": ["[-2 Food, -2 Production] [in capital] <for [50] turns>"]
+      },
+      {
+        "text": "招募流民入伍"
+        "uniques": ["[Military] units gain the [流民] promotion",
+            "[-5]% Strength <for [All] units> <for [50] turns>",
+            "[+15]% Production when constructing [Military] units [in all cities] <for [50] turns>"]
+      },
+      {
+        "text": "花钱买粮"
+        "uniques": ["Only available <when number of [[Gold]] is more than [300]>",
+             "Gain [-300] [Gold]",]
+      }
+    ]
+  },
+  {
+        "name": "千问的故事",
+        "civilopediaText":[ 
+        {"extraImage":"千问简影", "imageSize":410},
+        {"text": "某日你在民间微服私访遇到了一个小商铺。商铺最吸引你注意的是那仪态到位，好似某大户人家小姐一般，但那衣着却不像本国人士。你上前询问对方所贩何物。
+“此乃奶茶是香甜可口的饮品”那位小姐如是说道。
+“今天新开张你将是第一位顾客”。对此你..."}
+      ],
+    "choices": [
+      {
+        "text": "我可以帮你宣传推广一下。"
+        "uniques": ["[+10]% [Gold] [in capital] <for [1000] turns>",
+            "Gain [-20] [Gold]"]
+      },
+      {
+        "text": "你这个项目我很看好，我家中有些闲钱可否允许我资助你。"
+        "uniques": ["Only available <when number of [[Gold]] is more than [50]>",
+            "Gain [-50] [Gold]"
+            "[+1 Gold] [in all cities] <for [1000] turns>"]
+      },
+      {
+        "text": "你可有开店许可，不行给我点保护费吧！我保你。"
+        "uniques": ["Gain [200] [Gold]"]
+      }
+    ]
+  }
 ]

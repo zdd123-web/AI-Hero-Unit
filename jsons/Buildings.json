@@ -88,6 +88,27 @@
   ]
 },
 {
+  "name": "混元召唤台",
+  "isWonder": true,
+  "requiredTech": "Mathematics",
+  "cost": 300,
+  "maintenance": 1,
+  "faith": 4,
+  "gold": 6,
+  "culture": 4,
+  "cityStrength": 5,
+  "greatPersonPoints": {
+    "Great Artist": 1
+  },
+  "uniques": [
+    "Unsellable",
+    "Never destroyed when the city is captured",
+    "Creates a [混元雕像] improvement on a specific tile",
+    "Gain a free [Mosque] [in this city]",
+    "Free [混元] appears"
+  ]
+},
+{
   "name": "克劳德召唤台",
   "isWonder": true,
   "requiredTech": "Theology",
@@ -136,7 +157,7 @@
   "cost": 185,
   "maintenance": 1,
   "science": 5,
-  "gold": 5,
+  "gold": 4,
   "cityStrength": 5,
   "greatPersonPoints": {
     "Great Scientist": 1
