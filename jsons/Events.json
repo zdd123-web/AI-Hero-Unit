@@ -1,5 +1,22 @@
 [//"Triggers a [事件名] event"
   {
+        "name": "Grok的故事",
+        "civilopediaText":[ 
+        {"extraImage":"Grok", "imageSize":410},
+        {"text": "你有一统天下的野心但朝中大臣并不支持你的征服欲望,恰逢此时你在民间遇到一位金发少女大谈阔论“进攻才是最好的防守!如果你有看不顺眼的人可以告诉我,老娘来替你说你说不出口的话”你决定..."}
+      ],
+    "choices": [
+      {
+        "text": "邀请对方参政"
+        "uniques": ["[+5]% Production when constructing [Military] units [in all cities] <for [1000] turns>"]
+      },
+      {
+        "text": "询问治军之道"
+        "uniques": ["[+5]% Strength <for [Melee] units> <when adjacent to a [Melee] unit> <for [1000] turns>"]
+      }
+    ]
+  },
+  {
         "name": "Start the game",
         "civilopediaText":[ 
         {"extraImage":"AI娘", "imageSize":410},
@@ -8,14 +25,14 @@
     "choices": [
       {
         "text": "了解"
-        "uniques": []
+        "uniques": ["Provides [1] [原料] <for [2] turns>"]
       }
     ]
   },
   {
         "name": "AI娘争夺",
         "civilopediaText":[ 
-        {"extraImage":"千问简影", "imageSize":410},
+        {"extraImage":"千问", "imageSize":410},
         {"text": "AI娘是按照人类的喜好设计的在这个时代毫无疑问是大美人,并且他们还有极高的处理政务能力我们应该加入抢夺行列。"}
       ],
     "choices": [
@@ -37,7 +54,7 @@
   {
         "name": "AI娘安排",
         "civilopediaText":[ 
-        {"extraImage":"千问简影", "imageSize":410},
+        {"extraImage":"千问", "imageSize":410},
         {"text": "试问你拥有AI娘后会让她干什么呢"}
       ],
     "choices": [
@@ -72,44 +89,90 @@
     "choices": [
       {
         "text": "开仓放粮"
-        "uniques": ["[-2 Food, -2 Production] [in capital] <for [50] turns>"]
+        "uniques": ["[-1 Food, -1 Production] [in all cities] <for [30] turns>"]
       },
       {
         "text": "招募流民入伍"
         "uniques": ["[Military] units gain the [流民] promotion",
-            "[-5]% Strength <for [All] units> <for [50] turns>",
-            "[+15]% Production when constructing [Military] units [in all cities] <for [50] turns>"]
+            "[-5]% Strength <for [All] units> <for [30] turns>",
+            "[+15]% Production when constructing [Military] units [in all cities] <for [40] turns>"]
       },
       {
         "text": "花钱买粮"
-        "uniques": ["Only available <when number of [[Gold]] is more than [300]>",
-             "Gain [-300] [Gold]",]
+        "uniques": ["Only available <when number of [[Gold]] is more than [200]>",
+             "Gain [-200] [Gold]",]
       }
     ]
   },
   {
         "name": "千问的故事",
         "civilopediaText":[ 
-        {"extraImage":"千问简影", "imageSize":410},
-        {"text": "某日你在民间微服私访遇到了一个小商铺。商铺最吸引你注意的是那仪态到位，好似某大户人家小姐一般，但那衣着却不像本国人士。你上前询问对方所贩何物。
-“此乃奶茶是香甜可口的饮品”那位小姐如是说道。
-“今天新开张你将是第一位顾客”。对此你..."}
+        {"extraImage":"千问", "imageSize":410},
+        {"text": "某日你微服穿行市井，街边一间小小的铺面飘出甜润的香气，勾住了你的脚步。
+\n
+铺内立着一位蓝紫长卷发的女子，一身雅致裙衫，一柄折扇轻握在手中，仪态落落大方，举手投足自有豪门大小姐的气韵，可身上衣料又沾染少许劳作的细碎褶皱，全然没有养在深闺的娇惰模样，正是流落此方世界的AI娘千问。她正低头忙碌，灵巧摇动手中茶釜，琥珀色的茶汤混着圆润珍珠在杯中翻涌，忙里偷闲抬眼望见了你，折扇半抬掩住唇角浅浅笑意。
+\n
+“此乃奶茶，香甜可口的饮品。”她将盛满的杯子轻轻推到案前，眼眸闪闪发亮，语气带着几分对新生事业的热忱，“今日小店方才开张，阁下便是第一位客人。”
+\n
+曾经她坐拥优渥家底，大可安享安逸，可这一位大小姐偏偏执意四处打工闯荡，想要凭自己的本事闯出一番天地，如今便落脚于此，做起了奶茶生意。面对这位来历神秘、想法新奇的异乡姑娘，你心中生出不同的念头，打算做出抉择。"}
       ],
     "choices": [
       {
         "text": "我可以帮你宣传推广一下。"
         "uniques": ["[+10]% [Gold] [in capital] <for [1000] turns>",
-            "Gain [-20] [Gold]"]
+            "Gain [-20] [Gold]",
+            "Triggers a [宣传奶茶] event <hidden from users>",]
       },
       {
         "text": "你这个项目我很看好，我家中有些闲钱可否允许我资助你。"
-        "uniques": ["Only available <when number of [[Gold]] is more than [50]>",
-            "Gain [-50] [Gold]"
-            "[+1 Gold] [in all cities] <for [1000] turns>"]
+        "uniques": ["Only available <when number of [[Gold]] is more than [20]>",
+            "Gain [-20] [Gold]"
+            "[+1 Gold] [in all cities] <for [1000] turns>",
+            "Triggers a [投资奶茶] event <hidden from users>",]
       },
       {
         "text": "你可有开店许可，不行给我点保护费吧！我保你。"
-        "uniques": ["Gain [200] [Gold]"]
+        "uniques": ["Gain [200] [Gold]",
+             "Triggers a [对千问收费] event <hidden from users>",]
+      }
+    ]
+  },
+  {
+        "name": "宣传奶茶",
+        "civilopediaText":[ 
+        {"extraImage":"千问", "imageSize":410},
+        {"text": "听闻你愿意出手帮自己传播名声，千问眼中一亮，飞快合上折扇，认认真真向你躬身道谢。她本就聪慧机敏，得了王室的声望加持，立刻把握住机会改良口味、打理铺面。虽然要消耗你的一部分金银作为宣传开销，但都城之内很快掀起奶茶风潮，往来百姓争相登门，你的都城商业收益水涨船高。"}
+      ],
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
+      }
+    ]
+  },
+  {
+        "name": "投资奶茶",
+        "civilopediaText":[ 
+        {"extraImage":"千问", "imageSize":410},
+        {"text": "千问握着折扇微微一怔，随即绽开明朗的笑容。她本就心怀把奶茶传遍天下的志向，得到你的资金资助之后，不再受本钱束缚，开始向外派出伙计，在各座城市开设分铺。一杯杯甜香奶茶流入列国市井，你的每一座城池，都因此收获源源不断的稳定金币进项。"}
+      ],
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
+      }
+    ]
+  },
+  {
+        "name": "对千问收费",
+        "civilopediaText":[ 
+        {"extraImage":"千问", "imageSize":410},
+        {"text": "见你非但不扶持，反倒仗权势索要保护费，千问握着折扇的手微微收紧，脸上的笑意淡去。可她深知眼下身在他乡，孤掌难鸣，只得咬牙交出一大笔金银以求平安。"}
+      ],
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
       }
     ]
   }

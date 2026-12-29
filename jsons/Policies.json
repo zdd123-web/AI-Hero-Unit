@@ -69,6 +69,73 @@
             }
         ]
       },
+    {
+        "name": "Liberty",
+        "era": "Ancient era",
+        "priorities": {
+            
+        },
+        "uniques": ["[+1 Culture, +1 Gold] [in all cities]"
+        ],
+        "policies": [
+            {
+                "name": "Republic",
+                "row": 1,
+                "column": 1,
+                "requires": ["Liberty"],
+                "uniques": [
+                    "[+1 Production] [in all cities]",
+                    "[+10]% Production when constructing [All] buildings [in all cities]",
+                    "[+5]% Production when constructing [All] wonders [in all cities]",
+                ]
+            },
+            {
+                "name": "Citizenship",
+                "row": 1,
+                "column": 4,
+                "requires": ["Liberty"],
+                "uniques": [
+                    "Can build [all] improvements at a [+25]% rate",
+                    "[+50]% Production when constructing [Worker] units [in all cities]",
+                    "Free [Worker] appears"
+                ]
+            },
+            {
+                "name": "Collective Rule",
+                "requires": ["Republic"],
+                "row": 2,
+                "column": 1,
+                "uniques": [
+                    "[+50]% Production when constructing [Settler] units [in all cities]",
+                    "Free [Settler] appears"
+                ]
+            },
+            {
+                "name": "Representation",
+                "requires": ["Citizenship"],
+                "row": 2,
+                "column": 3,
+                "uniques": [
+                    "Each city founded increases culture cost of policies [33]% less than normal",
+                    "Empire enters golden age"
+                ]
+            },
+            {
+                "name": "Meritocracy",
+                "requires": ["Citizenship"],
+                "row": 2,
+                "column": 5,
+                "uniques": [
+                    "[+1 Happiness, +1 Science] [in all cities connected to capital]",
+                    "[-5]% Unhappiness from [Population] [in all non-occupied cities]"
+                ]
+            },
+            {
+                "name": "Liberty Complete",
+                "uniques": ["Free Great Person"]
+            }
+        ]
+    },
       {
         "name": "Honor",
         "era": "Ancient era",
@@ -89,7 +156,7 @@
                 "requires": [Honor],
                 "uniques": [
                    "[+15]% Production when constructing [Military] units [in all cities]",
-                    "Free [Great General] appears"
+                   "Free [Great General] appears"
                 ]
             },
             {

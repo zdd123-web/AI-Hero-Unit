@@ -6,6 +6,7 @@
     "Triggers a [AI娘争夺] event <when number of [turns] is equal to [25]> <for [Human player] Civilizations><upon turn start>",
     "Triggers a [AI娘安排] event <when number of [turns] is equal to [35]> <for [Human player] Civilizations><upon turn start>",
     "Triggers a [天灾人祸] event <when number of [turns] is equal to [50]> <for [Human player] Civilizations><upon turn start>",
+"Triggers a [Grok的故事] event <upon constructing [Grok召唤台]> <after turn number [15]>",
 "Triggers a [千问的故事] event <upon constructing [千问召唤台]> <after turn number [15]>"
 //<在回合为[1]时给玩家触发事件><当回合开始时>
      ]

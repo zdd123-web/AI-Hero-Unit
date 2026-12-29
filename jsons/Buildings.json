@@ -178,7 +178,7 @@
   "requiredTech": "Bronze Working",
   "cost": 185,
   "maintenance": 1,
-  "production": 10,
+  "production": 8,
   "gold": 4,
   "cityStrength": 5,
   "greatPersonPoints": {
