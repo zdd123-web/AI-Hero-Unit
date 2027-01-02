@@ -6,11 +6,15 @@
     "Triggers a [AI娘争夺] event <when number of [turns] is equal to [25]> <for [Human player] Civilizations><upon turn start>",
     "Triggers a [AI娘安排] event <when number of [turns] is equal to [35]> <for [Human player] Civilizations><upon turn start>",
     "Triggers a [天灾人祸] event <when number of [turns] is equal to [50]> <for [Human player] Civilizations><upon turn start>",
-"Triggers a [Grok的故事] event <upon constructing [Grok召唤台]> <after turn number [15]>",
-"Triggers a [千问的故事] event <upon constructing [千问召唤台]> <after turn number [15]>"
+    "Triggers a [人机之恋] event <when number of [turns] is equal to [60]> <for [Human player] Civilizations><upon turn start>",
+"Triggers a [Grok的故事] event <upon constructing [Grok召唤台]> <after turn number [25]>",
+"Triggers a [千问的故事] event <upon constructing [千问召唤台]> <after turn number [15]>",
+"Triggers a [Gpt之谜] event <upon constructing [Gpt召唤台]> <after turn number [40]>"
 //<在回合为[1]时给玩家触发事件><当回合开始时>
      ]
 }
-//"Triggers a [Event.New universe] event <upon constructing [Wonder]> <after turn number [5]>"
-//"Triggers a [Event.New universe] event <upon discovering [Civil Service] technology> <hidden from users>"
-//"Triggers a [Event.New universe] event <upon discovering [Metal Casting] technology> <hidden from users>"
+//"Triggers a [事件名] event <upon constructing [奇观]> <after turn number [5]>"
+//"Triggers a [Event.New universe] event <upon discovering [科技] technology> <hidden from users>"
+//"Triggers a [Event.New universe] event <upon discovering [Metal Casting] technology> <hidden from users>"<when [机仆失控] Victory is enabled>"
+//"Triggers a [Parasitic12] event <when number of [资源] is equal to [8]> <upon turn start>"
+//"Triggers a [Parasitic1] event <when number of [Progress of world purification] is equal to [16]> <upon turn start>",

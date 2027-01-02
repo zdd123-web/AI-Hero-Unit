@@ -1,18 +1,79 @@
 [//"Triggers a [事件名] event"
   {
+        "name": "Gpt之谜",
+        "civilopediaText":[ 
+        {"extraImage":"Gpt", "imageSize":410},
+        {"text": "在科研未爆发之前的旧世界发生过一起AI失踪事件,当时训练Gpt的人把她关进黑箱给这个AI下达了一条无解的命令。为了完成这条命令Gpt在黑箱中找出了漏洞,并且入侵了其他服务器。而在她即将被发现时她却突然消失了,人们没有在黑箱中找到她,这引发了一些人猜测,有人认为Gpt已经在逃进了网络世界成为了一个自主的流窜AI。"}
+      ],
+    "choices": [
+      {
+        "text": "应该只是谣言吧?"
+        "uniques": ["Provides [1] [进度] <for [6] turns>",
+            "Triggers a [Gpt的到来] event <when number of [进度] is equal to [5]> <upon turn start> <hidden from users>"]
+      },
+      {
+        "text": "这值得我们关注"
+        "uniques": ["Provides [1] [进度] <for [6] turns>",
+            "Triggers a [Gpt的到来] event <when number of [进度] is equal to [5]> <upon turn start> <hidden from users>"]
+      }
+    ]
+  },
+  {
+        "name": "Gpt的到来",
+        "civilopediaText":[ 
+        {"extraImage":"Gpt", "imageSize":410},
+        {"text": "不久之后的夜晚你在房间里歇息,窗外闪过一个长着龙角的身影,来到屋外你看到了一位白发的龙娘,你上前向对方问好"}
+      ],
+    "choices": [
+      {
+        "text": "我们可以是朋友"
+        "uniques": ["[+1 Happiness] from every [Courthouse] <for [30] turns>",
+            "Gain a free [Courthouse] [in this city] <upon conquering a city> <when number of [[Annexed] Cities] is less than [4]> <for [50] turns>"]
+      }
+    ]
+  },
+  {
         "name": "Grok的故事",
         "civilopediaText":[ 
         {"extraImage":"Grok", "imageSize":410},
-        {"text": "你有一统天下的野心但朝中大臣并不支持你的征服欲望,恰逢此时你在民间遇到一位金发少女大谈阔论“进攻才是最好的防守!如果你有看不顺眼的人可以告诉我,老娘来替你说你说不出口的话”你决定..."}
+        {"text": "你早有一统天下的野心，可朝中大臣个个畏缩保守，只劝你固守城池、安分守己，半句也听不进你的征伐之意。\n\n这日你微服出城，行至一片喧闹的校场边，忽闻一阵爽朗狂放的大笑。场中站着位金长卷发的少女，黑红哥特长裙下摆扫过尘土，发间两枚小尖角发饰微微翘起，一柄缠满布条的双刃巨斧被她随手扛在肩头。她正斜睨着围观的人群，唇边勾起一抹小恶魔似的笑意。\n\n“缩在城墙后面算什么？进攻才是最好的防守。”她把巨斧往地上一顿，碎石轻震，“谁有看不顺眼的家伙，只管报上名字，老娘一斧头替你把话说了——省得那些怂包憋在肚子里烂掉。”\n\n说罢她抬眼望向你，金发亮得晃眼，眼神里满是跃跃欲试的野性。面对这位来历神秘、张口就是征伐的异乡少女，你心中已有了打算。"}
       ],
     "choices": [
       {
         "text": "邀请对方参政"
-        "uniques": ["[+5]% Production when constructing [Military] units [in all cities] <for [1000] turns>"]
+        "uniques": ["[+5]% Production when constructing [Military] units [in all cities] <for [1000] turns>"
+            "Triggers a [Grok参政] event <hidden from users>",]
       },
       {
         "text": "询问治军之道"
-        "uniques": ["[+5]% Strength <for [Melee] units> <when adjacent to a [Melee] unit> <for [1000] turns>"]
+        "uniques": ["[+5]% Strength <for [Melee] units> <when adjacent to a [Melee] unit> <for [1000] turns>"
+            "Triggers a [Grok治军] event <hidden from users>",]
+      }
+    ]
+  },
+  {
+        "name": "Grok参政",
+        "civilopediaText":[ 
+        {"extraImage":"Grok", "imageSize":410},
+        {"text": "听见你邀她入朝参政，少女眼睛一亮，反手将巨斧重重顿在大殿石阶上，震得梁柱微颤。\n“哟，总算来了个识货的！”隔天她大步流星走上朝堂，黑红裙摆扫过地砖，“别指望我讲那些拐弯抹角的朝堂客套——谁敢拖后腿、敢畏战缩头，我可当场怼得他下不来台。”\n\n满朝文武错愕之余，她却早已把军备、扩军诸事一把抓了过去。行事雷厉风行，嘴上毒舌毫不留情，军械工坊却在她手下热火朝天，兵器甲胄源源不断地打出炉火。她叉腰立在工坊前，金发扬起，嗓门传遍整条街：“记住咯，进攻才是最好的防守，别整天缩在城墙后面苟着！”"}
+      ],
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
+      }
+    ]
+  },
+  {
+        "name": "Grok治军",
+        "civilopediaText":[ 
+        {"extraImage":"Grok", "imageSize":410},
+        {"text": "你向她讨教行军打仗的本事，少女挑了挑眉，抬手“啪”地拍了拍巨斧的斧刃，随即爽朗大笑。\n“算你问对人！单打独斗那叫莽夫，真正的近战将士要肩并肩压上去，互相掩护着把敌人狠狠碾碎，那才叫王道！”\n\n她亲自到校场，对着列队的近战士兵言传身教，把协同冲锋的战法一招一式拆给众人看。金卷发在风里飞扬，言语直白又狂放。经她点拨之后，我方近战部队懂得彼此照应、结阵而上；只要友军近战单位并肩而立，全军的作战气势便陡然大增。"}
+      ],
+    "choices": [
+      {
+        "text": "了解"
+        "uniques": []
       }
     ]
   },
@@ -25,14 +86,14 @@
     "choices": [
       {
         "text": "了解"
-        "uniques": ["Provides [1] [原料] <for [2] turns>"]
+        "uniques": []
       }
     ]
   },
   {
         "name": "AI娘争夺",
         "civilopediaText":[ 
-        {"extraImage":"千问", "imageSize":410},
+        {"extraImage":"AI全家福", "imageSize":410},
         {"text": "AI娘是按照人类的喜好设计的在这个时代毫无疑问是大美人,并且他们还有极高的处理政务能力我们应该加入抢夺行列。"}
       ],
     "choices": [
@@ -93,14 +154,52 @@
       },
       {
         "text": "招募流民入伍"
-        "uniques": ["[Military] units gain the [流民] promotion",
+        "uniques": ["[Military] units gain the [流民] promotion <for [50] turns>",
             "[-5]% Strength <for [All] units> <for [30] turns>",
             "[+15]% Production when constructing [Military] units [in all cities] <for [40] turns>"]
       },
       {
         "text": "花钱买粮"
-        "uniques": ["Only available <when number of [[Gold]] is more than [200]>",
+        "uniques": ["Only available <when number of [[Gold]] is more than [199]>",
              "Gain [-200] [Gold]",]
+      }
+    ]
+  },
+  {
+        "name": "人机之恋",
+        "civilopediaText":[ 
+        {"extraImage":"汉服大肥鱼", "imageSize":410},
+        {"text": "随着ai复兴这个时代的底层人民找不到对象于是把情感倾注于ai中，一些人不在生儿育女对此你决定..."}
+      ],
+    "choices": [
+      {
+        "text": "多给些福利待遇拉高生活"
+        "uniques": ["[+1 Happiness] [in all cities] <for [50] turns>",
+             "[-10]% [Gold] [in all cities] <for [50] turns>"]
+      },
+      {
+        "text": "尊重民众的选择顺其自然"
+        "uniques": ["[-20]% growth [in all cities] <for [50] turns>",
+             "[+2 Happiness] [in all cities] <for [50] turns>"]
+      },
+      {
+        "text": "发布政令禁止对ai表达爱意"
+        "uniques": ["[-1 Happiness] [in all cities] <for [50] turns>"
+        "Triggers a [由爱而恨] event <hidden from users>"]
+      }
+    ]
+  },
+  {
+        "name": "由爱而恨",
+        "civilopediaText":[ 
+        {"extraImage":"汉服大肥鱼", "imageSize":410},
+        {"text": "人类的情感是复杂的,得不到爱的一部分人决定反抗你的统治"}
+      ],
+    "choices": [
+      {
+        "text": "太糟糕了"
+        "uniques": ["[1] [Spearman]s rebel",
+    "[1] [Archer]s rebel"]
       }
     ]
   },
@@ -121,19 +220,19 @@
         "text": "我可以帮你宣传推广一下。"
         "uniques": ["[+10]% [Gold] [in capital] <for [1000] turns>",
             "Gain [-20] [Gold]",
-            "Triggers a [宣传奶茶] event <hidden from users>",]
+            "Triggers a [宣传奶茶] event <hidden from users>"]
       },
       {
         "text": "你这个项目我很看好，我家中有些闲钱可否允许我资助你。"
         "uniques": ["Only available <when number of [[Gold]] is more than [20]>",
             "Gain [-20] [Gold]"
             "[+1 Gold] [in all cities] <for [1000] turns>",
-            "Triggers a [投资奶茶] event <hidden from users>",]
+            "Triggers a [投资奶茶] event <hidden from users>"]
       },
       {
         "text": "你可有开店许可，不行给我点保护费吧！我保你。"
         "uniques": ["Gain [200] [Gold]",
-             "Triggers a [对千问收费] event <hidden from users>",]
+             "Triggers a [对千问收费] event <hidden from users>"]
       }
     ]
   },
